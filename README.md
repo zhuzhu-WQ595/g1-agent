@@ -1,8 +1,5 @@
-![Grove-G1](docs/media/banner.svg)
+# g1-agent
 
-# Grove-G1
-
-[![CI](https://github.com/Adyansh04/grove-g1/actions/workflows/ci.yml/badge.svg)](https://github.com/Adyansh04/grove-g1/actions/workflows/ci.yml)
 [![License: BSD-3-Clause](https://img.shields.io/badge/license-BSD--3--Clause-blue.svg)](LICENSE)
 
 An autonomy stack for the [Unitree G1](https://www.unitree.com/g1) humanoid, built on ROS 2 Jazzy
@@ -10,13 +7,13 @@ and developed in simulation first. The simulator, `unitree_mujoco`, speaks the s
 the robot, so the hardware interface, navigation and control code run unchanged on the real G1:
 moving over is a change of DDS domain and network interface.
 
+This repository is based on [grove-g1](https://github.com/Adyansh04/grove-g1) and extends it with
+PCD-driven simulation scenes, an office world with a navigation map, and LiDAR scan inspection
+tooling.
+
 Two companion projects, checked out here as submodules, complete it:
 [canopy](https://github.com/Adyansh04/canopy), the world model, and
 [NervROS](https://github.com/Adyansh04/nervros), an agent you talk to.
-
-The earlier Humble line, where Unitree's own leg controller walks the robot and this stack only
-adds the arms, lives on the
-[`humble-unitree`](https://github.com/Adyansh04/grove-g1/tree/humble-unitree) branch.
 
 ## What it does
 
@@ -46,6 +43,21 @@ adds the arms, lives on the
 - **Learned grasping.** A vision-language-action policy (GR00T N1.7) proposes arm motion, and each
   action chunk is checked against the planning scene before it runs. The pipeline works end to end,
   but the pretrained policy does not grasp yet: that needs demonstrations recorded on this robot.
+
+## Additions in this fork
+
+- **PCD-based simulation scenes.** New MuJoCo scenes built from real LiDAR scans:
+  `g1_office_scene.xml`, `g1_pcd_room_scene.xml` and `g1_two_floor_scene.xml` under
+  `workspace/src/g1_bringup/mjcf/`, with matching sensor configs (`sim_sensors_office.yaml`,
+  `sim_sensors_pcd_room.yaml`, `sim_sensors_two_floor.yaml`) and world definitions under
+  `workspace/src/g1_bringup/worlds/`.
+- **Office navigation map.** A ready-to-use map for the office scene:
+  `workspace/src/g1_navigation/maps/office.pgm` + `office.yaml`.
+- **Scan inspection tooling.** Scripts to inspect, align and turn PCD scans into sim scenes:
+  `scripts/inspect-pcd.py`, `scripts/align-pcd-preview.py`, `scripts/build-pcd-scene.py`,
+  `scripts/sim-stair-probe.py`. Sample data lives in `data/` (`sim_scan.pcd`, `pcd-inspection/`,
+  `worlds/`).
+- **Docs.** `docs/guides/two-floor-scan.md` and `docs/learning-notes.md`.
 
 ## Demos
 
@@ -125,8 +137,8 @@ NervROS demo also builds NervROS on the host, which needs ROS 2 Jazzy and Rust t
 [NervROS's README](workspace/src/nervros/README.md#quick-start) lists what to install.
 
 ```bash
-git clone --recurse-submodules https://github.com/Adyansh04/grove-g1.git
-cd grove-g1
+git clone --recurse-submodules git@github.com:zhuzhu-WQ595/g1-agent.git
+cd g1-agent
 cp .env.example .env
 ./scripts/manage.sh start
 ./scripts/manage.sh build
@@ -154,6 +166,7 @@ once.
 | [Open-vocabulary perception](docs/guides/open-vocabulary-grasping.md) | Objects named in text and measured in 3D, generated grasps, and instructions turned into phrases. | `open-vocabulary-grasping.sh` |
 | [Exploring and asking what is where](docs/guides/world-model.md) | canopy exploring an apartment: its rooms, its objects, and finding them by name. | `world-model.sh` |
 | [Talking to the robot with NervROS](docs/guides/nervros.md) | An agent you chat with: it looks, finds things, fixes the world model, runs missions you approve (pick and place included), keeps the robot out of zones you name, and watches the robot for you. | `nervros.sh` |
+| [Two-floor scan](docs/guides/two-floor-scan.md) | Building a two-floor simulation scene from a LiDAR scan. | — |
 | [Checking the map by hand](workspace/src/canopy/editor/doc/guide.md) | canopy's map editor: what to check in a saved world and how to fix it. | `world-model.sh editor` |
 
 The launchers live in `scripts/demos/`. Run one without arguments to list its variants, then name
@@ -230,10 +243,11 @@ cover. CI also builds the dev image whenever its inputs change and publishes it 
 ```
 .devcontainer/     the dev image
 docs/              one guide per demo, and the README's media
-scripts/           the container, stack teardown, host model servers and demo launchers
-servers/           grove-g1's host-side model servers
+scripts/           the container, stack teardown, host model servers, demo launchers and PCD tools
+servers/           host-side model servers
 workspace/src/     ROS 2 packages, and the canopy, NervROS, Livox and FAST-LIO submodules
 workspace/vendor/  the simulator, our unitree_mujoco fork
+data/              LiDAR scans, PCD inspection output and generated worlds
 ```
 
 [scripts/README.md](scripts/README.md) lists what each script does.
