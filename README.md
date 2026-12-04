@@ -1,19 +1,24 @@
-# g1-agent
+# G1 人形机器人具身智能自主系统
 
-[![License: BSD-3-Clause](https://img.shields.io/badge/license-BSD--3--Clause-blue.svg)](LICENSE)
+本项目基于 Grove-G1 开源项目进行工程复现与技术研究，以 Unitree G1 人形机器人为载体，构建集环境感知、空间认知、自主决策、任务规划与运动控制于一体的分层式具身智能系统。
 
-An autonomy stack for the [Unitree G1](https://www.unitree.com/g1) humanoid, built on ROS 2 Jazzy
-and developed in simulation first. The simulator, `unitree_mujoco`, speaks the same DDS channels as
-the robot, so the hardware interface, navigation and control code run unchanged on the real G1:
-moving over is a change of DDS domain and network interface.
+## 核心技术模块
 
-This repository is based on [grove-g1](https://github.com/Adyansh04/grove-g1) and extends it with
-PCD-driven simulation scenes, an office world with a navigation map, and LiDAR scan inspection
-tooling.
+- **物理仿真：** 基于 MuJoCo 的机器人动力学与传感器仿真。
+- **运动控制：** 基于强化学习的步态控制与全身运动控制。
+- **状态估计：** 基于 FAST-LIO2 的激光惯性里程计。
+- **建图定位：** 基于 SLAM Toolbox 与 AMCL 的环境建图与定位。
+- **自主导航：** 基于 Nav2 的路径规划、动态避障与目标导航。
+- **运动规划：** 基于 MoveIt 2 的双臂运动规划与碰撞检测。
+- **视觉感知：** 开放词汇目标识别、语义分割与三维空间定位。
+- **移动操作：** 自主导航、目标接近、物体抓取与放置。
+- **语义世界模型：** 基于 canopy 的语义建图、空间记忆与自主探索。
+- **任务编排：** 基于 BehaviorTree.CPP 的多技能协同与任务执行。
+- **具身智能：** 基于 LLM Agent 的自然语言理解、任务规划与技能调用，以及 VLA 视觉语言动作模型集成。
 
-Two companion projects, checked out here as submodules, complete it:
-[canopy](https://github.com/Adyansh04/canopy), the world model, and
-[NervROS](https://github.com/Adyansh04/nervros), an agent you talk to.
+## 项目目标
+
+探索大语言模型、语义世界模型与传统机器人感知、规划及控制算法的深度融合，研究人形机器人在复杂环境中的自主感知、空间认知、决策规划与任务执行能力。
 
 ## What it does
 
