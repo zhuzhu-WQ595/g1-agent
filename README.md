@@ -1,6 +1,6 @@
 # G1 人形机器人具身智能自主系统
 
-本项目基于 Grove-G1 开源项目进行工程复现与技术研究，以 Unitree G1 人形机器人为载体，构建集环境感知、空间认知、自主决策、任务规划与运动控制于一体的分层式具身智能系统。
+本项目以 Unitree G1 人形机器人为载体，构建集环境感知、空间认知、自主决策、任务规划与运动控制于一体的分层式具身智能系统。
 
 ## 核心技术模块
 
@@ -45,11 +45,11 @@
   into a box.
 - **Perception.** Objects are named in plain text, segmented in the head camera and placed in 3D
   with the aligned depth image. Without `perception:=true`, their poses come from the simulator.
-- **World model.** [canopy](https://github.com/Adyansh04/canopy) explores a building until its
+- **World model.** [canopy] explores a building until its
   cameras have seen every room. It keeps the rooms, the objects in them and the camera coverage on
   the SLAM map, so missions name their targets ("the dustbin in the office") instead of carrying
   coordinates.
-- **Talking to it.** [NervROS](https://github.com/Adyansh04/nervros) looks through the cameras,
+- **Talking to it.** [LLM Agent]) looks through the cameras,
   asks canopy where things are, and turns what you ask into missions you approve.
   `nervros_executor` checks and runs them with the same skills as the hand-written trees. It keeps
   the robot out of rooms and objects you name (Nav2 plans around them too), pauses and resumes
@@ -74,29 +74,16 @@
   `worlds/`).
 - **Docs.** `docs/guides/two-floor-scan.md` and `docs/learning-notes.md`.
 
-## Demos
-
-### Navigation with Nav2
-
-![Nav2 demo](docs/media/grove_nav2_demo.gif)
-
-### Arm planning with MoveIt
-
-![MoveIt demo](docs/media/grove_moveit_demo.gif)
-
-### Pick and place
-
-![Pick and place demo](docs/media/grove_pick_place_demo.gif)
-
-### canopy and NervROS
+=
+### canopy and LLMagent
 
 Two parts are their own repositories, checked out as submodules. Neither knows about the G1: the
 G1's side of each lives here.
 
 | Project | What it is | In this repository |
 |---|---|---|
-| [canopy](https://github.com/Adyansh04/canopy) | The world model: it explores a building until its cameras have seen every room, keeps the rooms, objects and camera coverage on the SLAM map, and has a map editor. | `workspace/src/canopy`; the G1's topics and values in `g1_bringup/launch/world_model.launch.py` |
-| [NervROS](https://github.com/Adyansh04/nervros) | A Rust agent you talk to, in a desktop app or a terminal: it looks through the cameras, asks canopy where things are, and turns requests into missions you approve. It runs on the host. | `workspace/src/nervros`; the G1's profile in `g1_bringup/config/nervros/`, its executor in `g1_orchestration` |
+| [canopy] | The world model: it explores a building until its cameras have seen every room, keeps the rooms, objects and camera coverage on the SLAM map, and has a map editor. | `workspace/src/canopy`; the G1's topics and values in `g1_bringup/launch/world_model.launch.py` |
+| [LLM Agent]) | A Rust agent you talk to, in a desktop app or a terminal: it looks through the cameras, asks canopy where things are, and turns requests into missions you approve. It runs on the host. | `workspace/src/nervros`; the G1's profile in `g1_bringup/config/nervros/`, its executor in `g1_orchestration` |
 
 ## Quick start
 
