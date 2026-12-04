@@ -1,0 +1,435 @@
+version: 1
+grid: {resolution: 0.05000000074505806, origin_x: -10.550046181348844, origin_y: -10.054716384288021, width: 405, height: 406}
+next_room: 10
+next_object: 83
+voxel: 0.040000000000000001
+rooms:
+  - {id: "R3", name: "room C", type: "office", type_confidence: 0.94999998807907104, type_source: "describer", x: 3.4744489426544574, y: -5.1220274158316874, checked: false, outline: [[7.5749540887347031, -6.3297163287811955], [7.2249540835192967, -6.0297163243108471], [7.1749540827742386, -5.6797163190954407], [7.4249540864995289, -5.3797163146250924], [7.7249540909698773, -5.5297163168602665], [8.324954099910574, -1.3797162550204476], [1.5249539985826779, -0.3797162401192864], [0.77495398740680699, -1.0797162505500992], [0.22495397921116833, -1.1297162512951573], [-0.4750460312196445, -1.8297162617259701], [-1.4250460453757476, -8.6797163637989243], [7.0749540812841225, -9.9297163824253758]]}
+  - {id: "R2", name: "room B", type: "dining room", type_confidence: 0.94999998807907104, type_source: "describer", x: -5.6225324169793369, y: -3.8018905147248341, checked: false, outline: [[-0.87504603718010898, -1.8297162617259701], [-1.5750460476109218, -1.0797162505500992], [-1.6250460483559799, -0.52971624235446058], [-2.3250460587867927, 0.17028376807635226], [-9.1750461608597469, 1.1202837822324554], [-10.425046179486198, -7.3297163436823567], [-10.025046173525734, -7.4797163459175309], [-9.0250461586245727, -7.5297163466625889], [-8.8750461563893985, -7.6297163481527051], [-1.9250460528263282, -8.6297163630538662]]}
+  - {id: "R7", name: "room G", type: "", type_confidence: 0, type_source: "", x: -0.40798428821370814, y: 0.14241717449685118, checked: false, outline: [[-0.52504603196470256, -1.8297162617259701], [0.22495397921116833, -1.0797162505500992], [0.77495398740680699, -1.0297162498050412], [1.5249539985826779, -0.17971623713905416], [1.5249539985826779, 0.020283765841178081], [0.82495398815186505, 0.72028377627199092], [0.77495398740680699, 1.3702837859577457], [0.12495397772105221, 2.0202837956435005], [-0.32504602898447033, 2.0202837956435005], [-0.9750460386702251, 1.3702837859577457], [-1.6250460483559799, 1.3202837852126876], [-2.3250460587867927, 0.6202837747818748], [-2.3250460587867927, 0.22028376882141032], [-1.5750460476109218, -0.52971624235446058], [-1.5250460468658638, -1.0797162505500992], [-0.7250460349449348, -1.8297162617259701]]}
+  - {id: "R1", name: "room A", type: "office", type_confidence: 0.94999998807907104, type_source: "describer", x: 4.8172637425290405, y: 3.9340677111417164, checked: false, outline: [[9.6249541192820836, 7.520283877599887], [5.774954061912613, 8.1202838865405838], [5.7249540611675549, 7.7202838805801193], [5.5749540589323807, 7.5702838783449451], [5.3749540559521485, 6.2202838582283775], [5.2249540537169743, 6.2702838589734355], [5.1749540529719162, 6.0702838559932033], [4.9249540492466259, 6.1702838574833194], [5.1249540522268582, 6.2702838589734355], [4.9249540492466259, 6.2702838589734355], [4.7749540470114518, 6.4202838612086097], [4.8749540485015679, 6.9202838686591903], [5.2749540544620324, 7.470283876854829], [5.0249540507367421, 7.470283876854829], [5.0749540514818001, 7.7702838813251773], [4.9249540492466259, 7.9202838835603515], [4.8249540477565098, 7.8202838820702354], [4.8749540485015679, 8.2702838887757579], [1.0749539918771553, 8.7702838962263385], [0.12495397772105221, 2.0702837963885585], [0.82495398815186505, 1.3702837859577457], [0.87495398889692311, 0.72028377627199092], [1.5749539993277359, 0.020283765841178081], [8.3749541006556321, -0.92971624831492505]]}
+  - {id: "R5", name: "room E", type: "office", type_confidence: 0.85000002384185791, type_source: "describer", x: -4.2985625717118499, y: 5.3247086388392244, checked: false, outline: [[-0.32504602898447033, 2.0702837963885585], [0.67495398591669087, 8.8702838977164546], [-7.8250461407431793, 10.120283916342906], [-9.1250461601146888, 1.620283789683036], [-2.3750460595318508, 0.6202837747818748], [-1.6250460483559799, 1.3702837859577457], [-0.9750460386702251, 1.4202837867028038]]}
+objects:
+  - id: 1
+    label: "suitcase"
+    votes: {"scissors": 0.303955078, "suitcase": 0.643310547}
+    name: "robot hand"
+    caption: "white 3D model of a robotic hand with articulated fingers and smooth plastic-like material."
+    centre: [0.31303591766803462, 0.092262898314751735]
+    size: [0.19832413377102762, 0.31706722211891808, 0.12]
+    yaw: 1.4259339988793673
+    observations: 3
+    first_seen: 1794544023.1715455
+    last_seen: 1794544025.1847596
+    misses: 10
+    top_seen: true
+    state: removed
+    best_view_score: 6051.0719685517261
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 2
+    label: "bench"
+    votes: {"bench": 0.788574219, "suitcase": 0.336425781}
+    name: "glove"
+    caption: "white, smooth, 3D-printed-looking glove with visible fingers and wrist cuff."
+    centre: [0.35958322523555081, -0.16285688695235928]
+    size: [0.091129531721469259, 0.1645173189030483, 0.12]
+    yaw: 1.4259339988793673
+    observations: 3
+    first_seen: 1794544025.1847596
+    last_seen: 1794544029.7827811
+    misses: 10
+    top_seen: true
+    state: removed
+    best_view_score: 4081.6486897183349
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 4
+    label: "desk"
+    votes: {"bench": 2.26708984, "book": 12.4018555, "box": 0.807617188, "candle": 14.5620117, "chair": 4.45581055, "coffee table": 0.598144531, "desk": 33.7333984, "laptop": 0.52734375, "shelf": 0.926269531, "toy": 7.36987305, "tray": 4.25317383, "umbrella": 0.878417969}
+    name: "dining table"
+    caption: "wooden table with grey legs and scattered objects on top"
+    centre: [3.3984452618463914, -5.0535629387950163]
+    size: [1.2175597153316486, 1.8491791178099826, 0.92000000000000004]
+    yaw: 1.4259339988793673
+    observations: 143
+    first_seen: 1794544050.0809929
+    last_seen: 1794545306.8830848
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 122853.35428954172
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 5
+    label: "bench"
+    votes: {"bench": 11.4052734, "desk": 5.21411133}
+    name: "dining table"
+    caption: "a simple wooden table with four dark legs, viewed from an angle against a plain grey background."
+    centre: [-6.1510880514376325, -4.2118585064077809]
+    size: [0.25522790573710308, 0.51694004293418949, 0.76000000000000001]
+    yaw: 1.4259339988793673
+    observations: 27
+    first_seen: 1794544119.581187
+    last_seen: 1794544782.3808105
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 125264.43984402576
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 6
+    label: "trash can"
+    votes: {"scissors": 0.368408203, "speaker": 2.07373047, "trash can": 6.9909668, "vase": 0.381103516}
+    name: "cylinder"
+    caption: "a smooth, dark gray 3D cylinder with rounded edges and a matte finish"
+    centre: [-7.9657140384645775, -4.4191665285781818]
+    size: [0.29480875932633482, 0.32861591361665704, 0.40000000000000002]
+    yaw: 1.4259339988793673
+    observations: 18
+    first_seen: 1794544119.581187
+    last_seen: 1794544636.2691355
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 6641.7781921103597
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 11
+    label: "box"
+    votes: {"box": 7.15551758, "dresser": 0.345214844}
+    name: "wooden block"
+    caption: "a solid brown cube with a rough, possibly unfinished edge on the right side, appearing to be made of wood or painted material."
+    centre: [-2.4845275583851234, 6.9631544081579442]
+    size: [0.95120253977314118, 0.86542757127430026, 0.64000000000000001]
+    yaw: 1.4259339988793673
+    observations: 16
+    first_seen: 1794544244.0827878
+    last_seen: 1794546300.2831039
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 10145.446237412281
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 14
+    label: "umbrella"
+    votes: {"umbrella": 0.755615234}
+    name: ""
+    caption: ""
+    centre: [-0.78249699333681288, -2.211306456082911]
+    size: [0.66836098665043653, 0.36242250516631713, 0.16]
+    yaw: 1.4259339988793673
+    observations: 2
+    first_seen: 1794544291.7831764
+    last_seen: 1794544292.9826999
+    misses: 0
+    top_seen: false
+    state: active
+    best_view_score: 75.179389049671599
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 17
+    label: "chair"
+    votes: {"bed": 2.72094727, "bench": 2.5715332, "chair": 4.89697266, "laptop": 3.01342773, "mirror": 3.93286133, "monitor": 0.739257812, "shelf": 1.78808594, "shoe rack": 2.04321289, "television": 1.95703125, "window": 0.320800781}
+    name: "bookshelf"
+    caption: "a blue and grey wooden bookshelf with two shelves, holding a blue box on the top shelf."
+    centre: [5.1545292231892201, 6.9516455230712442]
+    size: [2.2130448593751249, 0.84674265342279353, 1.4399999999999999]
+    yaw: 1.4259339988793673
+    observations: 38
+    first_seen: 1794544334.2852716
+    last_seen: 1794545852.1830688
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 93889.556046262616
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 25
+    label: "box"
+    votes: {"bed": 0.399902344, "bench": 1.0546875, "box": 5.14135742, "chair": 4.3269043, "mirror": 1.74365234, "monitor": 0.684082031, "shelf": 1.49047852, "shoe rack": 2.81469727, "tablet": 0.375732422, "television": 0.908691406, "umbrella": 1.29199219}
+    name: "bookshelf"
+    caption: "blue metal shelving unit with wire mesh back and three levels, holding colorful blocks."
+    centre: [7.0313157342099615, -5.5342914873963238]
+    size: [0.73230607181366958, 1.0689217162927365, 1.24]
+    yaw: 1.4259339988793673
+    observations: 31
+    first_seen: 1794544846.283186
+    last_seen: 1794545307.1846857
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 54902.289112657309
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 67
+    label: "desk"
+    votes: {"bed": 0.338134766, "box": 0.674560547, "desk": 0.692871094, "monitor": 0.341552734, "umbrella": 0.385009766}
+    name: "blue box"
+    caption: "a solid blue rectangular box with a small white mark on its side, sitting on a grey background."
+    centre: [3.0771135631301396, 3.1350869305927311]
+    size: [1.2229963063006353, 0.95396142487431534, 0.76000000000000001]
+    yaw: 1.4259339988793673
+    observations: 7
+    first_seen: 1794544701.0849395
+    last_seen: 1794545878.9748731
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 22857.118596290355
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 68
+    label: "desk"
+    votes: {"bench": 0.447509766, "chair": 1.43774414, "desk": 9.7878418, "stool": 1.34716797}
+    name: "desk"
+    caption: "a simple wooden desk with four dark legs and a flat brown top."
+    centre: [6.9273186173456258, 5.5672615373103618]
+    size: [0.75823307489483671, 0.79865284146224624, 0.92000000000000004]
+    yaw: 1.4259339988793673
+    observations: 21
+    first_seen: 1794545432.2850144
+    last_seen: 1794545852.1830688
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 71110.947564935312
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 69
+    label: "box"
+    votes: {"box": 1.81835938, "chair": 0.638183594}
+    name: "orange cabinet"
+    caption: "a solid orange wooden cabinet with a flat top and a small blue object on it, sitting on a checkered floor."
+    centre: [7.0990634862884869, 3.0391790015753402]
+    size: [1.0395267658530298, 1.0250911455378264, 1.1200000000000001]
+    yaw: 1.4259339988793673
+    observations: 7
+    first_seen: 1794545432.2850144
+    last_seen: 1794545878.974973
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 17064.475271813571
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 72
+    label: "box"
+    votes: {"box": 1.90332031}
+    name: "storage box"
+    caption: "a plain orange cardboard box with a flat lid and visible edges, sitting on a neutral grey background."
+    centre: [5.2259225870801034, 7.7555541650579913]
+    size: [0.55919852296728934, 0.52415785309179119, 0.40000000000000002]
+    yaw: 1.4259339988793673
+    observations: 5
+    first_seen: 1794545568.0827022
+    last_seen: 1794545770.3690412
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 11267.307161021163
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 73
+    label: "box"
+    votes: {"book": 1.84814453, "box": 5.19580078}
+    name: "cardboard box"
+    caption: "a plain brown cardboard box with an open top, sitting on a grey background."
+    centre: [6.9036297204701, 5.3248820007310265]
+    size: [0.2832606772680259, 0.51497239762681168, 0.12]
+    yaw: 1.4259339988793673
+    observations: 12
+    first_seen: 1794545615.1869555
+    last_seen: 1794545829.1927419
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 1936.4742279052734
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 78
+    label: "monitor"
+    votes: {"bottle": 1.26269531, "lamp": 0.397949219, "monitor": 1.42797852, "speaker": 0.303955078, "vase": 0.332763672}
+    name: "water bottle"
+    caption: "dark grey plastic bottle with a smooth surface and rounded base"
+    centre: [-3.3869659951651578, 4.0893455092197417]
+    size: [0.60568310624540889, 0.54877914890887025, 1.6400000000000001]
+    yaw: 1.4259339988793673
+    observations: 8
+    first_seen: 1794545914.0777295
+    last_seen: 1794546282.1750782
+    misses: 0
+    top_seen: false
+    state: active
+    best_view_score: 11968.227348915732
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 79
+    label: "box"
+    votes: {"bed": 0.366699219, "box": 3.62695312, "filing cabinet": 0.605957031, "first aid kit": 0.604003906, "laptop": 0.4609375, "monitor": 0.341552734, "umbrella": 2.55151367}
+    name: "blue cube"
+    caption: "a solid blue cube with smooth edges and flat surfaces, appearing to be made of plastic or painted wood."
+    centre: [-6.3485566175738883, 4.534125221647523]
+    size: [0.76432245518162167, 0.77770969458431205, 0.64000000000000001]
+    yaw: 1.4259339988793673
+    observations: 14
+    first_seen: 1794545914.0777295
+    last_seen: 1794546300.2831039
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 40378.445256946259
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 81
+    label: "bottle"
+    votes: {"bottle": 2.95581055, "lamp": 0.327636719, "monitor": 0.879394531, "speaker": 1.23925781, "umbrella": 0.317382812, "vase": 1.52783203}
+    name: ""
+    caption: ""
+    centre: [-5.93916631011116, 7.4457135516125357]
+    size: [0.57765036157530503, 0.5438436102932469, 1.3600000000000001]
+    yaw: 1.4259339988793673
+    observations: 12
+    first_seen: 1794544244.1908987
+    last_seen: 1794546242.0766816
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 21621.440834246063
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+events:
+  - {t: 1794544024.2808721, id: 1, kind: appeared, label: "suitcase", at: [0.31536570691429766, 0.094376158960392018]}
+  - {t: 1794544028.080884, id: 2, kind: appeared, label: "bench", at: [0.35979575194255636, -0.16201078266628033]}
+  - {t: 1794544032.0853097, id: 1, kind: missing, label: "suitcase", at: [0.31536570691429766, 0.094376158960392018]}
+  - {t: 1794544033.1811216, id: 2, kind: missing, label: "bench", at: [0.35979575194255636, -0.16201078266628033]}
+  - {t: 1794544036.2690544, id: 2, kind: removed, label: "bench", at: [0.35979575194255636, -0.16201078266628033]}
+  - {t: 1794544040.1707714, id: 1, kind: removed, label: "suitcase", at: [0.31536570691429766, 0.094376158960392018]}
+  - {t: 1794544053.0849833, id: 4, kind: appeared, label: "desk", at: [4.2977851661318116, -4.6218064155436913]}
+  - {t: 1794544120.3767545, id: 6, kind: appeared, label: "trash can", at: [-7.9424403977623337, -4.3967264065033298]}
+  - {t: 1794544121.2870944, id: 5, kind: appeared, label: "desk", at: [-6.7005358508910877, -4.5207694321401899]}
+  - {t: 1794544244.9726942, id: 13, kind: appeared, label: "vase", at: [-6.0236904095917909, 7.3747028879811953]}
+  - {t: 1794544244.9729939, id: 11, kind: appeared, label: "box", at: [-2.5519690503010413, 6.9521454604376771]}
+  - {t: 1794544244.9729939, id: 12, kind: appeared, label: "box", at: [-2.5523839272105882, 6.9522059844333199]}
+  - {t: 1794544244.9729939, id: 12, kind: merged, label: "box", at: [-2.5523839272105882, 6.9522059844333199], other: 11}
+  - {t: 1794544291.7831764, id: 4, kind: moved, label: "desk", at: [3.3988708508734415, -5.0477406514889394]}
+  - {t: 1794544292.9826999, id: 14, kind: appeared, label: "umbrella", at: [-0.78249699333681288, -2.211306456082911]}
+  - {t: 1794544305.8812261, id: 16, kind: appeared, label: "box", at: [-2.5069053251560582, 6.7297604690367718]}
+  - {t: 1794544335.1827605, id: 17, kind: appeared, label: "chair", at: [4.8958395408265503, 6.5631007581115783]}
+  - {t: 1794544307.2828524, id: 16, kind: merged, label: "box", at: [-2.5068447866162309, 6.730175445643086], other: 11}
+  - {t: 1794544702.0812035, id: 21, kind: appeared, label: "desk", at: [2.528570640803407, 2.7387496854789304]}
+  - {t: 1794544851.0807576, id: 24, kind: appeared, label: "desk", at: [3.3724999552855879, -4.9885065604516026]}
+  - {t: 1794544855.276901, id: 26, kind: appeared, label: "chair", at: [2.6542862047223728, -4.4991664522842365]}
+  - {t: 1794544855.2770009, id: 25, kind: appeared, label: "chair", at: [6.3722591913547637, -4.9988707214493022]}
+  - {t: 1794544855.2770009, id: 24, kind: merged, label: "desk", at: [3.3724999552855879, -4.9885065604516026], other: 4}
+  - {t: 1794544856.3809175, id: 26, kind: merged, label: "chair", at: [2.6542862047223728, -4.4991664522842365], other: 4}
+  - {t: 1794544868.7832823, id: 27, kind: appeared, label: "toy", at: [3.3424401379860642, -5.5232736527622626]}
+  - {t: 1794544868.7832823, id: 28, kind: appeared, label: "shelf", at: [4.2599999904632568, -4.619999885559082]}
+  - {t: 1794544868.7832823, id: 29, kind: appeared, label: "toy", at: [3.5008335477157644, -5.2542862285642302]}
+  - {t: 1794544868.7832823, id: 28, kind: merged, label: "shelf", at: [4.2599999904632568, -4.619999885559082], other: 4}
+  - {t: 1794544896.3749466, id: 30, kind: appeared, label: "book", at: [3.7971430373100641, -5.0995833642249293]}
+  - {t: 1794544896.3749466, id: 31, kind: appeared, label: "candle", at: [2.9742862571744606, -4.8991665476516681]}
+  - {t: 1794544899.5893934, id: 30, kind: merged, label: "book", at: [3.7971430373100641, -5.0995833642249293], other: 4}
+  - {t: 1794544945.375057, id: 34, kind: appeared, label: "box", at: [3.8138712944342257, -5.1391060331927703]}
+  - {t: 1794544949.2689793, id: 32, kind: appeared, label: "candle", at: [3.2028569286332291, -4.9404168310783412]}
+  - {t: 1794544949.2689793, id: 34, kind: merged, label: "box", at: [3.8167281753837385, -5.1395228070506516], other: 4}
+  - {t: 1794544949.2689793, id: 31, kind: merged, label: "candle", at: [3.0709538678923103, -5.1191042379863347], other: 4}
+  - {t: 1794544949.2689793, id: 27, kind: merged, label: "toy", at: [3.3216066093437875, -5.5289874146612883], other: 4}
+  - {t: 1794544949.2689793, id: 32, kind: merged, label: "candle", at: [3.2028569286332291, -4.9404168310783412], other: 4}
+  - {t: 1794544970.1849754, id: 25, kind: moved, label: "chair", at: [6.7812082294935836, -5.4268454484696171]}
+  - {t: 1794544996.2730429, id: 38, kind: appeared, label: "tray", at: [3.9208335072845886, -5.1742862878298226]}
+  - {t: 1794545007.37094, id: 35, kind: appeared, label: "box", at: [7.4097603243404215, -5.7330946187514389]}
+  - {t: 1794544996.7849567, id: 38, kind: merged, label: "tray", at: [3.9004167500160252, -5.1771431858076902], other: 4}
+  - {t: 1794545053.2770824, id: 35, kind: merged, label: "box", at: [7.3775598079557518, -5.816726249347032], other: 25}
+  - {t: 1794545075.1874969, id: 42, kind: appeared, label: "desk", at: [3.4099383064317244, -5.2776845188525767]}
+  - {t: 1794545075.1874969, id: 29, kind: merged, label: "toy", at: [3.4841072215966449, -5.2518461214725987], other: 4}
+  - {t: 1794545079.5908637, id: 42, kind: merged, label: "desk", at: [3.3875589840954761, -5.2223739694729199], other: 4}
+  - {t: 1794545084.0849752, id: 45, kind: appeared, label: "book", at: [3.7930945931035178, -5.170239621362323]}
+  - {t: 1794545084.0849752, id: 46, kind: appeared, label: "toy", at: [3.403273633449706, -5.217559904490245]}
+  - {t: 1794545099.182673, id: 45, kind: merged, label: "book", at: [3.7947011840519247, -5.1792270600654344], other: 4}
+  - {t: 1794545099.182673, id: 46, kind: merged, label: "toy", at: [3.4032736334497051, -5.1975599235637313], other: 4}
+  - {t: 1794545114.8827934, id: 49, kind: appeared, label: "book", at: [3.8032736096078485, -5.217559904490245]}
+  - {t: 1794545124.3770614, id: 50, kind: appeared, label: "candle", at: [3.0399999618530273, -4.7000000476837167]}
+  - {t: 1794545124.3770614, id: 51, kind: appeared, label: "toy", at: [3.4057137405413362, -5.1608336165180981]}
+  - {t: 1794545128.7850671, id: 49, kind: merged, label: "tray", at: [3.8314311707532758, -5.1958323041365633], other: 4}
+  - {t: 1794545128.7850671, id: 50, kind: merged, label: "candle", at: [3.0200000085731897, -4.6800000550894936], other: 4}
+  - {t: 1794545128.7850671, id: 51, kind: merged, label: "toy", at: [3.4057137405413362, -5.1608336165180981], other: 4}
+  - {t: 1794545214.2891965, id: 56, kind: appeared, label: "candle", at: [3.4740000275697245, -4.7819999549381604]}
+  - {t: 1794545214.2891965, id: 57, kind: appeared, label: "candle", at: [3.0191664332107502, -4.8257139335604036]}
+  - {t: 1794545214.2891965, id: 58, kind: appeared, label: "toy", at: [3.5600000619888315, -5.1799998283386239]}
+  - {t: 1794545218.3690457, id: 56, kind: merged, label: "candle", at: [3.4740000275697245, -4.7819999549381604], other: 4}
+  - {t: 1794545218.3690457, id: 57, kind: merged, label: "candle", at: [3.0191664332107502, -4.8257139335604036], other: 4}
+  - {t: 1794545218.3690457, id: 58, kind: merged, label: "toy", at: [3.5600000619888315, -5.1799998283386239], other: 4}
+  - {t: 1794545273.2906663, id: 59, kind: appeared, label: "book", at: [3.8905957855938382, -5.0444634021784092]}
+  - {t: 1794545273.2906663, id: 60, kind: appeared, label: "toy", at: [3.5395831879951452, -5.2028569286332296]}
+  - {t: 1794545273.2906663, id: 62, kind: appeared, label: "candle", at: [3.32041670710068, -4.8571432525648923]}
+  - {t: 1794545273.5897372, id: 61, kind: appeared, label: "candle", at: [3.380416771573679, -5.4971431020221333]}
+  - {t: 1794545276.9850163, id: 59, kind: merged, label: "book", at: [3.8877389046443254, -5.0440466283205279], other: 4}
+  - {t: 1794545276.9850163, id: 60, kind: merged, label: "toy", at: [3.5399999618530273, -5.2000000476837158], other: 4}
+  - {t: 1794545276.9850163, id: 61, kind: merged, label: "candle", at: [3.380416771573679, -5.4971431020221333], other: 4}
+  - {t: 1794545276.9850163, id: 62, kind: merged, label: "candle", at: [3.3199999332427979, -4.8600001335144052], other: 4}
+  - {t: 1794545390.1848769, id: 67, kind: appeared, label: "box", at: [3.114877326615316, 3.0532656403347511]}
+  - {t: 1794545433.373045, id: 68, kind: appeared, label: "bench", at: [6.9020837312065977, 5.2942844101940443], other: 2}
+  - {t: 1794545433.373045, id: 69, kind: appeared, label: "box", at: [6.7130359231408683, 3.0722627970007395]}
+  - {t: 1794545579.2847447, id: 72, kind: appeared, label: "box", at: [5.2102360057405681, 7.6872598470081011]}
+  - {t: 1794545615.7910719, id: 73, kind: appeared, label: "box", at: [6.9404168310783412, 5.3228568141923116]}
+  - {t: 1794545619.1809802, id: 17, kind: moved, label: "bench", at: [4.3155202520132443, 6.5031476440811806]}
+  - {t: 1794545727.180927, id: 21, kind: merged, label: "desk", at: [2.528570640803407, 2.7387496854789304], other: 67}
+  - {t: 1794545768.8807492, id: 74, kind: appeared, label: "bed", at: [4.7408959125564243, 7.3090463632737297]}
+  - {t: 1794545770.3690412, id: 74, kind: merged, label: "bed", at: [4.7529771461898047, 7.3147655048674434], other: 17}
+  - {t: 1794545930.276942, id: 78, kind: appeared, label: "monitor", at: [-3.4077389852676077, 4.0440467620740019]}
+  - {t: 1794545948.3747592, id: 79, kind: appeared, label: "umbrella", at: [-6.3481576160816839, 4.4382724207649371]}
+  - {t: 1794546082.7788732, id: 81, kind: appeared, label: "bottle", at: [-5.8094041819056308, 7.4555363303146418]}
+  - {t: 1794546217.1829698, id: 13, kind: merged, label: "vase", at: [-6.0236904095917909, 7.3747028879811953], other: 81}

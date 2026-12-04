@@ -491,7 +491,8 @@ def generate_launch_description():
             DeclareLaunchArgument(
                 "world",
                 default_value="navigation",
-                description="Which scene to stage. 'navigation' is the facility and 'apartment' "
+                description="Which scene to stage. 'office' is the office floor plan; "
+                "'navigation' is the facility and 'apartment' "
                 "five furnished rooms; each has a committed map, which localization picks by "
                 "world, and against any other world it will not converge. 'manipulation' is one "
                 "object at arm's length, for a pick without navigating to the workbench first; "

@@ -1,0 +1,104 @@
+# A new office floor plan. Generate with tools/build_world.py --plan worlds/office.yaml.
+# The robot starts at (0, 0) in reception. All doors are open and at least 1.8 m wide.
+# Room names and prop ids describe the simulator, not inputs to real visual exploration.
+name: office
+wall: {thickness: 0.12, height: 2.6, lintel: 2.1}
+outline: [[-4.0, -6.0], [14.0, 6.0]]
+rooms:
+  - {id: reception, name: reception lounge, type: living_room, rect: [[-4, -6], [1, 6]]}
+  - {id: hallway, name: central corridor, type: hallway, rect: [[1, -1.2], [14, 1.2]]}
+  - {id: meeting, name: meeting room, type: office, rect: [[1, 1.2], [7, 6]]}
+  - {id: workstations, name: open office, type: office, rect: [[7, 1.2], [14, 6]]}
+  - {id: pantry, name: staff kitchen, type: kitchen, rect: [[1, -6], [7, -1.2]]}
+  - {id: archive, name: archive room, type: storage, rect: [[7, -6], [14, -1.2]]}
+walls:
+  - [[1, -6], [1, 6]]
+  - [[1, 1.2], [14, 1.2]]
+  - [[1, -1.2], [14, -1.2]]
+  - [[7, 1.2], [7, 6]]
+  - [[7, -6], [7, -1.2]]
+doorways:
+  - {between: [reception, hallway], centre: [1, 0], width: 2.0}
+  - {between: [hallway, meeting], centre: [4, 1.2], width: 1.8}
+  - {between: [hallway, workstations], centre: [10.5, 1.2], width: 2.0}
+  - {between: [hallway, pantry], centre: [4, -1.2], width: 1.8}
+  - {between: [hallway, archive], centre: [10.5, -1.2], width: 1.8}
+floor: tex_laminate_floor
+floor_patches:
+  - {texture: tex_floor_tiles, rect: [[1.06, -5.94], [6.94, -1.26]]}
+  - {texture: tex_concrete_floor, rect: [[7.06, -5.94], [13.94, -1.26]]}
+walls_texture: tex_plaster_wall
+lights:
+  - {name: sun, directional: true, dir: [-0.35, 0.25, -0.9], diffuse: 0.4, shadow: true}
+  - {name: reception, pos: [-1.5, 0, 2.5], diffuse: 0.35}
+  - {name: corridor, pos: [7.5, 0, 2.5], diffuse: 0.35}
+  - {name: meeting, pos: [4, 3.6, 2.5], diffuse: 0.35}
+  - {name: workstations, pos: [10.5, 3.6, 2.5], diffuse: 0.35, shadow: true}
+  - {name: pantry, pos: [4, -3.6, 2.5], diffuse: 0.35}
+  - {name: archive, pos: [10.5, -3.6, 2.5], diffuse: 0.35}
+synonyms:
+  desk: [office desk, table]
+  dining_table: [table, conference table]
+  chair: [seat, office chair]
+  sofa: [couch]
+  shelf: [shelving unit, rack]
+  bookshelf: [bookcase]
+  dustbin: [trash can, wastebasket]
+  fridge: [refrigerator]
+  counter: [kitchen counter]
+  potted_plant: [plant]
+props:
+  reception:
+    - {body: sofa_1, asset: ph_sofa_02, pose: [-1.5, -5.2, 180]}
+    - {body: coffee_table_1, asset: ph_modern_coffee_table_01, pose: [-1.5, -3.7, 0]}
+    - {body: book_1, asset: gso_book, pose: [-1.6, -3.7, 15], support: coffee_table_1}
+    - {body: potted_plant_1, asset: ph_potted_plant_02, pose: [-3.4, -5.3, 0]}
+    - {body: desk_1, asset: ph_metal_office_desk, pose: [-1.5, 4.8, 0]}
+    - {body: laptop_1, asset: gso_laptop, pose: [-1.5, 4.8, 0], support: desk_1}
+    - {body: chair_1, asset: ph_school_chair_01, pose: [-1.5, 3.7, 180]}
+    - {body: potted_plant_2, asset: ph_potted_plant_01, pose: [-3.4, 5.3, 0]}
+  meeting:
+    - {body: dining_table_1, asset: ph_dining_table, pose: [4, 4, 0], proxy_height: 0.706}
+    - {body: chair_2, asset: ph_dining_chair_02, pose: [3.4, 2.95, 180]}
+    - {body: chair_3, asset: ph_dining_chair_02, pose: [4.6, 2.95, 180]}
+    - {body: chair_4, asset: ph_dining_chair_02, pose: [3.4, 5.05, 0]}
+    - {body: chair_5, asset: ph_dining_chair_02, pose: [4.6, 5.05, 0]}
+    - {body: laptop_2, asset: gso_laptop, pose: [3.6, 4, 0], support: dining_table_1}
+    - {body: mug_1, asset: gso_mug_ace, pose: [4.5, 4.2, 0], support: dining_table_1}
+    - {body: cabinet_1, asset: ph_modern_wooden_cabinet, pose: [6.5, 3.8, -90]}
+    - {body: television_1, asset: ph_television_01, pose: [6.5, 3.8, -90], support: cabinet_1}
+  workstations:
+    - {body: desk_2, asset: ph_metal_office_desk, pose: [8.8, 5.2, 0]}
+    - {body: desk_3, asset: ph_metal_office_desk, pose: [12, 5.2, 0]}
+    - {body: chair_6, asset: ph_school_chair_01, pose: [8.8, 4.1, 180]}
+    - {body: chair_7, asset: ph_school_chair_01, pose: [12, 4.1, 180]}
+    - {body: laptop_3, asset: gso_laptop, pose: [8.5, 5.2, 0], support: desk_2}
+    - {body: laptop_4, asset: gso_laptop, pose: [11.7, 5.2, 0], support: desk_3}
+    - {body: mug_2, asset: gso_mug_cole, pose: [9.4, 5.2, 0], support: desk_2}
+    - {body: book_2, asset: gso_book, pose: [12.6, 5.2, 20], support: desk_3}
+    - {body: dustbin_1, asset: gso_wastebasket, pose: [13.5, 5.3, 0]}
+    - {body: potted_plant_3, asset: ph_potted_plant_01, pose: [13.4, 2, 0]}
+  pantry:
+    - {body: fridge_1, asset: nv_refrigerator_040, pose: [1.65, -5.35, 180]}
+    - body: counter_1
+      pose: [4.3, -5.55, 180]
+      boxes:
+        - {size: [2.6, 0.6, 0.86], pos: [0, 0.02, 0.43], rgba: [0.9, 0.9, 0.88, 1]}
+        - {size: [2.6, 0.64, 0.04], pos: [0, 0, 0.88], texture: tex_marble}
+      meshes:
+        - {asset: nv_cabinet_door_002, pos: [-1, -0.294, 0.1]}
+        - {asset: nv_cabinet_door_002, pos: [-0.5, -0.294, 0.1]}
+        - {asset: nv_cabinet_door_002, pos: [0, -0.294, 0.1]}
+        - {asset: nv_cabinet_door_002, pos: [0.5, -0.294, 0.1]}
+        - {asset: nv_cabinet_door_002, pos: [1, -0.294, 0.1]}
+    - {body: microwave_1, asset: nv_microwave_043, pose: [3.5, -5.55, 180], support: counter_1}
+    - {body: kettle_1, asset: nv_kettle_005, pose: [4.7, -5.55, 180], support: counter_1}
+    - {body: mug_3, asset: gso_mug_room_essentials, pose: [5.25, -5.4, 0], support: counter_1}
+    - {body: dustbin_2, asset: gso_wastebasket, pose: [6.5, -5.5, 0]}
+  archive:
+    - {body: shelf_1, asset: ph_steel_frame_shelves_03, pose: [10.5, -5.5, 180]}
+    - {body: cardboard_box_1, asset: ph_cardboard_box_01, pose: [10, -5.5, 0], support: shelf_1, z: 0.66}
+    - {body: cardboard_box_2, asset: ph_cardboard_box_01, pose: [11, -5.5, 0], support: shelf_1, z: 0.66}
+    - {body: bookshelf_1, asset: ph_wooden_bookshelf_worn, pose: [13.5, -3.3, -90]}
+    - {body: crate_1, asset: ph_wooden_crate_02, pose: [8, -5.4, 0]}
+    - {body: crate_2, asset: ph_plastic_crate_02, pose: [13.3, -5.4, 0]}

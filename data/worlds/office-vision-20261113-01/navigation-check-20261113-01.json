@@ -1,0 +1,143 @@
+{
+  "map_file": "/root/data/worlds/office-vision-20261113-01/map.yaml",
+  "mode": "localization",
+  "odometry": "fast_lio",
+  "goals": [
+    {
+      "name": "corridor",
+      "target": [
+        4.0,
+        0.0,
+        0.0
+      ],
+      "status": 4,
+      "nav2_error_code": 0,
+      "nav2_error_message": "",
+      "elapsed_s": 11.97,
+      "end_pose": [
+        3.662,
+        -0.0575,
+        0.1021
+      ],
+      "xy_error_m": 0.343,
+      "covariance": {
+        "x": 0.031885,
+        "y": 0.02174,
+        "yaw": 0.010336
+      }
+    },
+    {
+      "name": "workstations",
+      "target": [
+        10.5,
+        2.5,
+        1.5707963267948966
+      ],
+      "status": 4,
+      "nav2_error_code": 0,
+      "nav2_error_message": "",
+      "elapsed_s": 22.87,
+      "end_pose": [
+        10.4492,
+        2.2762,
+        1.2054
+      ],
+      "xy_error_m": 0.229,
+      "covariance": {
+        "x": 0.025592,
+        "y": 0.021145,
+        "yaw": 0.010468
+      }
+    },
+    {
+      "name": "pantry",
+      "target": [
+        4.0,
+        -3.0,
+        -1.5707963267948966
+      ],
+      "status": 4,
+      "nav2_error_code": 0,
+      "nav2_error_message": "",
+      "elapsed_s": 31.93,
+      "end_pose": [
+        3.9227,
+        -2.7127,
+        -1.3196
+      ],
+      "xy_error_m": 0.298,
+      "covariance": {
+        "x": 0.02389,
+        "y": 0.017663,
+        "yaw": 0.011259
+      }
+    },
+    {
+      "name": "return_to_reception",
+      "target": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "status": 4,
+      "nav2_error_code": 0,
+      "nav2_error_message": "",
+      "elapsed_s": 22.98,
+      "end_pose": [
+        0.1997,
+        0.0856,
+        0.2371
+      ],
+      "xy_error_m": 0.217,
+      "covariance": {
+        "x": 0.019064,
+        "y": 0.036868,
+        "yaw": 0.010828
+      }
+    }
+  ],
+  "acceptance_xy_m": 0.8,
+  "passed": true,
+  "start_pose": [
+    0.0081,
+    0.0017,
+    -0.0186
+  ],
+  "start_covariance": {
+    "x": 0.0,
+    "y": 0.0,
+    "yaw": 0.0
+  },
+  "start_map_to_odom": [
+    0.0,
+    -0.0,
+    -0.0
+  ],
+  "controllers": {
+    "agile_controller": "active",
+    "locomotion_safety_controller": "active",
+    "waist_freeze_controller": "active",
+    "joint_state_broadcaster": "active",
+    "imu_sensor_broadcaster": "active",
+    "right_hand_controller": "inactive",
+    "left_hand_controller": "inactive",
+    "locomotion_freeze_controller": "inactive",
+    "arm_trajectory_controller": "active",
+    "arm_freeze_controller": "inactive"
+  },
+  "end_map_to_odom": [
+    -0.1686,
+    0.1397,
+    0.0714
+  ],
+  "observed_map": {
+    "width": 362,
+    "height": 241,
+    "resolution": 0.05000000074505806,
+    "origin": [
+      -4.33895085,
+      -5.97769765
+    ]
+  },
+  "min_upright_z": 0.9971
+}

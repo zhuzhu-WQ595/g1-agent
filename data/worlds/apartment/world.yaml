@@ -1,0 +1,903 @@
+version: 1
+grid: {resolution: 0.05000000074505806, origin_x: -6.3746840339923097, origin_y: -8.8480434602125619, width: 436, height: 299}
+next_room: 11
+next_object: 48
+voxel: 0.040000000000000001
+rooms:
+  - {id: "R9", name: "room I", type: "storage room", type_confidence: 0.69204152249134954, type_source: "objects", x: 11.111863418931431, y: -5.7072907252388676, checked: false, outline: [[13.300316259188037, -7.1230434345080589], [12.900316253227572, -7.0230434330179428], [12.850316252482514, -6.8730434307827686], [13.050316255462747, -5.9230434166266654], [13.250316258442979, -5.8230434151365493], [13.550316262913327, -5.8730434158816074], [13.900316268128734, -4.0230433883144592], [12.350316245031934, -3.7230433838441108], [12.000316239816527, -3.4730433801188205], [10.850316222680192, -3.4230433793737625], [9.3003161995833921, -3.1230433749034141], [8.3503161854272889, -7.7730434441938137], [9.3503162003284501, -7.9730434471740459], [9.6003162040537404, -7.4730434397234653], [9.5503162033086824, -7.3730434382333492], [9.9003162085240888, -7.3230434374882911], [11.950316239071469, -7.7730434441938137], [12.000316239816527, -8.5730434561147426], [12.95031625397263, -8.7230434583499168]]}
+  - {id: "R4", name: "room D", type: "office", type_confidence: 0.98816721245378403, type_source: "objects", x: 5.3517777627270187, y: -4.548354512820203, checked: false, outline: [[9.0003161951130437, -3.023043373413298], [6.5003161578601407, -2.5230433659627174], [6.1503161526447343, -2.223043361492369], [4.8003161325281667, -2.173043360747311], [2.4003160967653798, -1.6730433532967304], [2.1503160930400895, -3.2230433763935302], [2.0503160915499734, -3.3230433778836463], [2.550316099000554, -3.4730433801188205], [2.4503160975104379, -4.3730433935298656], [2.3003160952752637, -4.6230433972551559], [1.750316087079625, -4.7730433994903301], [1.6503160855895089, -5.4730434099211429], [1.8003160878246831, -5.523043410666201], [1.5503160840993928, -5.7230434136464332], [1.6503160855895089, -6.0230434181167816], [1.4503160826092767, -6.3230434225871299], [3.5503161139017152, -6.7730434292926525], [3.9503161198621797, -5.9730434173717235], [4.6503161302929925, -6.0730434188618396], [4.7503161317831086, -5.4730434099211429], [5.0003161355083989, -5.3730434084310268], [5.3503161407238053, -5.523043410666201], [5.2503161392336892, -6.1230434196068977], [5.100316136998515, -6.1730434203519557], [5.900316148919444, -6.423043424077246], [5.8003161474293279, -7.2730434367432331], [7.8003161772316503, -7.6730434427036975], [7.8503161779767083, -7.4730434397234653], [8.0503161809569406, -7.5730434412135814]]}
+  - {id: "R1", name: "room A", type: "kitchen", type_confidence: 0.99999128539594673, type_source: "objects", x: -1.1340619821362163, y: 0.25949181650545516, checked: false, outline: [[2.1503160930400895, -1.6230433525516723], [2.7003161012357282, -0.97304334286591754], [2.8503161034709024, -0.57304333690545306], [2.8503161034709024, -0.17304333094498858], [2.6003160997456121, 0.52695667948582425], [3.6003161146467733, 5.1769567487762238], [0.25031606472788326, 5.9269567599520947], [0.2003160639828252, 5.5769567547366883], [0.00031606100259295999, 5.326956751011398], [-0.64968394868316182, 5.4269567525015141], [-0.89968395240845211, 5.6269567554817463], [-2.9496839829558326, 6.0269567614422108], [-2.9996839837008906, 5.9269567599520947], [-3.2496839874261809, 5.9769567606971528], [-3.349683988916297, 5.6769567562268044], [-4.149684000837226, 5.8269567584619786], [-5.3496840187186194, 0.17695667427041784], [-4.7996840105229808, 0.076956672780301716], [-4.999684013503213, -1.1730433458461498], [-5.0996840149933291, -1.373043348826382], [-5.1996840164834452, -1.2730433473362659], [-5.6996840239340258, -1.323043348081324], [-6.1996840313846064, -3.9230433868243431], [-6.0496840291494323, -3.8230433853342269], [-5.8996840269142581, -3.9730433875694011], [-5.8496840261692, -3.873043386079285], [-5.6496840231889678, -4.1230433898045753], [-5.5996840224439097, -4.0230433883144592], [-5.4996840209537936, -4.1230433898045753], [-5.4496840202087355, -3.6730433830990528], [-5.2996840179735614, -3.4730433801188205], [-5.3996840194636775, -3.4230433793737625], [-5.3496840187186194, -3.1730433756484722], [-5.1996840164834452, -3.023043373413298], [-5.2996840179735614, -2.9730433726682399], [-5.0496840142482711, -2.6730433681978916], [-4.1996840015822841, -2.8230433704330657], [-4.0996840000921679, -2.9730433726682399], [-4.2996840030724002, -3.8230433853342269], [-5.0496840142482711, -4.9730434024705623], [-3.7996839956218196, -5.2730434069409107], [-3.7496839948767615, -4.9230434017255043], [-3.4996839911514712, -4.8230434002353881], [-1.2996839583689166, -5.3230434076859687], [-1.3996839598590327, -5.523043410666201], [-1.2996839583689166, -5.573043411411259], [-1.3496839591139747, -5.7730434143914913], [1.2003160788839864, -6.2730434218420719]]}
+  - {id: "R10", name: "room J", type: "hallway", type_confidence: 0.80000000000000004, type_source: "objects", x: 8.4699057854333759, y: -1.8070586375224365, checked: false, outline: [[14.350316274834256, -2.173043360747311], [14.150316271854024, -2.0730433592571949], [12.100316241306643, -1.7230433540417884], [12.050316240561585, -1.5730433518066143], [11.400316230875831, -1.5730433518066143], [11.050316225660424, -1.373043348826382], [10.90031622342525, -1.4730433503164981], [6.3003161548799085, -0.523043336160395], [6.2503161541348504, -0.37304333392522082], [5.5003161429589795, -0.37304333392522082], [5.1503161377435731, -0.17304333094498858], [4.8503161332732248, -0.22304333169004664], [2.7503161019807862, 0.22695667501547589], [2.9003161042159604, -0.57304333690545306], [2.4503160975104379, -1.4230433495714401], [5.0003161355083989, -1.9230433570220207], [5.1503161377435731, -2.0730433592571949], [5.900316148919444, -2.0730433592571949], [6.4003161563700246, -2.3730433637275432], [6.4503161571150827, -2.2730433622374271], [10.800316221935134, -3.1230433749034141], [11.100316226405482, -3.3230433778836463], [11.750316236091237, -3.3230433778836463], [12.100316241306643, -3.5230433808638786], [12.45031624652205, -3.4730433801188205], [14.00031626961885, -3.8230433853342269]]}
+  - {id: "R8", name: "room H", type: "living room", type_confidence: 0.49088359046283303, type_source: "objects", x: 11.971849811105804, y: 0.88247416591183014, checked: false, outline: [[14.750316280794721, -0.073043329454872463], [14.400316275579314, -0.2730433324351047], [14.350316274834256, -0.17304333094498858], [13.750316265893559, -0.073043329454872463], [13.800316266638617, 0.57695668023088231], [13.950316268873792, 0.77695668321111455], [14.600316278559546, 0.67695668172099843], [14.900316283029895, 0.47695667874076619], [15.350316289735417, 2.7769567130134369], [14.300316274089198, 2.9269567152486111], [14.25031627334414, 3.0269567167387272], [13.900316268128734, 2.2269567048177983], [12.050316240561585, 2.6269567107782628], [12.000316239816527, 3.1769567189739014], [12.100316241306643, 3.4769567234442498], [9.7503162062889146, 3.9269567301497723], [9.4503162018185662, 2.7269567122683789], [9.5003162025636243, 2.5269567092881466], [9.8003162070339727, 2.3769567070529725], [9.6503162047987985, 1.5269566943869854], [9.5003162025636243, 1.2269566899166371], [9.1503161973482179, 1.2769566906616951], [8.8003161921328115, -0.47304333541533694], [9.0003161951130437, -0.42304333467027888], [9.1003161966031598, -0.62304333765051112], [8.7503161913877534, -0.72304333914062724], [10.90031622342525, -1.1730433458461498], [11.15031622715054, -1.4230433495714401], [12.300316244286876, -1.4730433503164981], [14.350316274834256, -1.9230433570220207]]}
+  - {id: "R5", name: "room E", type: "bedroom", type_confidence: 0.99489337934611344, type_source: "objects", x: 6.0245639492044676, y: 1.8147563562096469, checked: false, outline: [[8.5503161884075212, -0.42304333467027888], [8.400316186172347, -0.37304333392522082], [8.6003161891525792, -0.32304333318016276], [8.9503161943679856, 1.5269566943869854], [8.1503161824470567, 1.6269566958771016], [7.8003161772316503, 1.8769566996023919], [8.0503161809569406, 2.4769567085430886], [8.1003161817019986, 3.1269567182288434], [8.2003161831921147, 3.1769567189739014], [8.1003161817019986, 3.3769567219541337], [8.5503161884075212, 3.9269567301497723], [8.6003161891525792, 4.1769567338750626], [7.9503161794668245, 4.2269567346201207], [7.4503161720162439, 4.4269567376003529], [7.3003161697810697, 4.0269567316398884], [6.750316161585431, 4.1269567331300046], [6.6003161593502568, 3.8769567294047143], [6.4003161563700246, 2.6269567107782628], [6.3003161548799085, 2.5269567092881466], [4.8003161325281667, 2.8769567145035531], [4.4503161273127603, 4.9769567457959916], [3.8503161183720636, 5.1269567480311657], [3.3003161101764249, 2.5269567092881466], [3.350316110921483, 2.3269567063079144], [3.2003161086863088, 2.026956701837566], [3.3003161101764249, 1.8769566996023919], [3.1503161079412507, 1.8269566988573338], [3.2003161086863088, 1.6769566966221596], [3.0503161064511346, 1.3769566921518113], [3.6003161146467733, 0.97695668619134679], [3.5503161139017152, 0.37695667725065007], [4.0503161213522958, 0.17695667427041784], [4.20031612358747, 0.22695667501547589], [4.250316124332528, 0.12695667352535978], [5.0003161355083989, 0.026956672035243656], [5.2003161384886312, -0.17304333094498858], [6.2503161541348504, -0.22304333169004664], [8.5003161876624631, -0.72304333914062724]]}
+objects:
+  - id: 2
+    label: "chair"
+    votes: {"chair": 7}
+    name: ""
+    caption: ""
+    centre: [-2.8155475643464176, 2.2203121086255253]
+    size: [0.53817995057054246, 0.45219030714306557, 1]
+    yaw: 1.3631021458075709
+    observations: 6
+    first_seen: 1794449536.2293127
+    last_seen: 1794449549.6291926
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 16523.505692481995
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 3
+    label: "chair"
+    votes: {"chair": 7}
+    name: ""
+    caption: ""
+    centre: [-1.8272699047554921, 2.0333190461485717]
+    size: [0.55880036941747324, 0.45987491943333852, 1]
+    yaw: 1.3631021458075709
+    observations: 6
+    first_seen: 1794449536.2293127
+    last_seen: 1794449549.6291926
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 22031.030452251434
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 4
+    label: "chair"
+    votes: {"chair": 14}
+    name: ""
+    caption: ""
+    centre: [-1.5470980235307414, 3.8955943854662376]
+    size: [0.54080554770373523, 0.65820231650307126, 1]
+    yaw: 1.3631021458075709
+    observations: 12
+    first_seen: 1794449536.2293127
+    last_seen: 1794449603.6294134
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 12006.134765625
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 5
+    label: "bowl"
+    votes: {"bowl": 3}
+    name: ""
+    caption: ""
+    centre: [-1.7695551543299977, 3.1346575647137001]
+    size: [0.23570184367929989, 0.23570184367929989, 0.12]
+    yaw: 1.3631021458075709
+    observations: 3
+    first_seen: 1794449536.2293127
+    last_seen: 1794449549.5295115
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 294.37809419631958
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 7
+    label: "chair"
+    votes: {"chair": 18}
+    name: ""
+    caption: ""
+    centre: [-2.4237317593203502, 4.0314753194967272]
+    size: [0.73388175050708182, 0.68388175050708178, 1]
+    yaw: 1.3631021458075709
+    observations: 16
+    first_seen: 1794449549.0294104
+    last_seen: 1794449603.6294134
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 65741.954244911671
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 8
+    label: "counter"
+    votes: {"counter": 16}
+    name: ""
+    caption: ""
+    centre: [-1.9702358855215181, 5.9612407785475234]
+    size: [0.53878376274980244, 2.57182799851712, 0.92000000000000004]
+    yaw: 1.3631021458075709
+    observations: 13
+    first_seen: 1794449570.6292093
+    last_seen: 1794449603.6294134
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 61478.830187082291
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 9
+    label: "stove"
+    votes: {"stove": 13}
+    name: ""
+    caption: ""
+    centre: [-0.26299503486120246, 5.6163966457368435]
+    size: [0.55219030788812407, 0.79574300704787548, 0.92000000000000004]
+    yaw: 1.3631021458075709
+    observations: 11
+    first_seen: 1794449570.6292093
+    last_seen: 1794449602.9354794
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 48502.310620880133
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 10
+    label: "dustbin"
+    votes: {"dustbin": 6}
+    name: ""
+    caption: ""
+    centre: [0.39914965028911886, 5.715964563344321]
+    size: [0.25219840836434843, 0.32223070570661144, 0.32000000000000001]
+    yaw: 1.3631021458075709
+    observations: 5
+    first_seen: 1794449570.6292093
+    last_seen: 1794449571.5295148
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 18114.498304724693
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 12
+    label: "fridge"
+    votes: {"fridge": 13}
+    name: ""
+    caption: ""
+    centre: [-3.7179679694572387, 6.1743624936075667]
+    size: [0.804363954820424, 0.92583226422570952, 1.76]
+    yaw: 1.3631021458075709
+    observations: 11
+    first_seen: 1794449570.6294091
+    last_seen: 1794449603.6294134
+    misses: 0
+    top_seen: false
+    state: active
+    best_view_score: 17640.997085571289
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 13
+    label: "microwave"
+    votes: {"microwave": 7}
+    name: ""
+    caption: ""
+    centre: [-2.7938305181302265, 6.1692759297839235]
+    size: [0.35522356803976057, 0.66009793594237731, 0.35999999999999999]
+    yaw: 1.3631021458075709
+    observations: 7
+    first_seen: 1794449570.6294091
+    last_seen: 1794449602.9354794
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 6110.3113152980804
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 14
+    label: "kettle"
+    votes: {"kettle": 7}
+    name: ""
+    caption: ""
+    centre: [-1.664035415736415, 5.9008504978779257]
+    size: [0.16776965061553903, 0.28309032530601547, 0.28000000000000014]
+    yaw: 1.3631021458075709
+    observations: 7
+    first_seen: 1794449570.6294091
+    last_seen: 1794449602.9354794
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 1630.2774703502655
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 15
+    label: "box"
+    votes: {"box": 7}
+    name: ""
+    caption: ""
+    centre: [-2.2768149247852492, 5.915114224668435]
+    size: [0.15742096623074794, 0.17391728533034675, 0.16000000000000003]
+    yaw: 1.3631021458075709
+    observations: 7
+    first_seen: 1794449570.6294091
+    last_seen: 1794449602.9354794
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 225.89336425065994
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 16
+    label: "dining table"
+    votes: {"dining table": 14}
+    name: ""
+    caption: ""
+    centre: [-2.0927645361655123, 3.2347917874099439]
+    size: [1.8962312935855261, 1.994558690655259, 0.76000000000000001]
+    yaw: 1.3631021458075709
+    observations: 12
+    first_seen: 1794449536.2293127
+    last_seen: 1794449603.6294134
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 60485.600333213806
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 17
+    label: "armchair"
+    votes: {"armchair": 15}
+    name: ""
+    caption: ""
+    centre: [-4.6996840090328647, -3.1980433760210012]
+    size: [1.0033060635252085, 1.0726597532469682, 1.04]
+    yaw: 1.3631021458075709
+    observations: 12
+    first_seen: 1794449621.8292325
+    last_seen: 1794449756.1291177
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 120384.95312523842
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 18
+    label: "cabinet"
+    votes: {"cabinet": 11}
+    name: ""
+    caption: ""
+    centre: [-2.6878466978772795, -5.2444770302092785]
+    size: [0.58467198253079089, 2.1399761725996429, 0.68000000000000005]
+    yaw: 1.3631021458075709
+    observations: 9
+    first_seen: 1794449626.1294146
+    last_seen: 1794449756.1291177
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 4642.9796258807182
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 19
+    label: "toy elephant"
+    votes: {"toy elephant": 4}
+    name: ""
+    caption: ""
+    centre: [-3.4182992712729572, -4.9719291208434537]
+    size: [0.11828064415383197, 0.13477696325343033, 0.12]
+    yaw: 1.3631021458075709
+    observations: 4
+    first_seen: 1794449626.1296144
+    last_seen: 1794449755.7324138
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 150.29144302010536
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 20
+    label: "bed"
+    votes: {"bed": 5}
+    name: ""
+    caption: ""
+    centre: [5.5235068237582645, 3.7593988445626945]
+    size: [1.9308620697500394, 1.8156850235337425, 1.28]
+    yaw: 1.3631021458075709
+    observations: 3
+    first_seen: 1794449676.1281261
+    last_seen: 1794449677.6292365
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 81402.462416768074
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 22
+    label: "wardrobe"
+    votes: {"wardrobe": 5}
+    name: ""
+    caption: ""
+    centre: [8.3329569455700927, 3.121484241283107]
+    size: [0.58181752508326845, 0.15321991656076236, 1.52]
+    yaw: 1.3631021458075709
+    observations: 3
+    first_seen: 1794449676.1281261
+    last_seen: 1794449677.6292365
+    misses: 0
+    top_seen: false
+    state: active
+    best_view_score: 6108.0455234885221
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 23
+    label: "nightstand"
+    votes: {"nightstand": 3}
+    name: ""
+    caption: ""
+    centre: [4.8534975079530156, 4.6208143946263442]
+    size: [0.43674303190067398, 0.60772581940160841, 0.2400000000000001]
+    yaw: 1.3631021458075709
+    observations: 3
+    first_seen: 1794449676.1283259
+    last_seen: 1794449677.6292017
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 1947.6097297668457
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 24
+    label: "clock"
+    votes: {"clock": 3}
+    name: ""
+    caption: ""
+    centre: [4.8040354014312996, 4.7191493876811563]
+    size: [0.10388489905213391, 0.15742143282019058, 0.19999999999999996]
+    yaw: 1.3631021458075709
+    observations: 3
+    first_seen: 1794449676.1283259
+    last_seen: 1794449677.6292017
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 189.22720742225647
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 25
+    label: "nightstand"
+    votes: {"nightstand": 5}
+    name: ""
+    caption: ""
+    centre: [7.0563616342482618, 4.2582500856304843]
+    size: [0.35919743132993903, 0.48156988829613551, 0.72000000000000008]
+    yaw: 1.3631021458075709
+    observations: 5
+    first_seen: 1794449676.1281261
+    last_seen: 1794449677.6292365
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 7121.7925343513489
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 26
+    label: "toy dinosaur"
+    votes: {"toy dinosaur": 3}
+    name: ""
+    caption: ""
+    centre: [7.0951140530070589, 4.1768147817341017]
+    size: [0.12652880370363115, 0.12652880370363115, 0.16000000000000003]
+    yaw: 1.3631021458075709
+    observations: 3
+    first_seen: 1794449676.1283259
+    last_seen: 1794449677.6292017
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 156.1495167016983
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 27
+    label: "desk"
+    votes: {"desk": 4}
+    name: ""
+    caption: ""
+    centre: [4.8169385729242364, -6.6165587470688756]
+    size: [0.96595755208971101, 2.1193557537527123, 0.68000000000000005]
+    yaw: 1.3631021458075709
+    observations: 4
+    first_seen: 1794449714.0295117
+    last_seen: 1794449714.6315215
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 55044.521179199219
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 28
+    label: "chair"
+    votes: {"chair": 4}
+    name: ""
+    caption: ""
+    centre: [4.9953334883651204, -5.8094207658892518]
+    size: [0.82667363531827198, 0.61433588167601672, 1.04]
+    yaw: 1.3631021458075709
+    observations: 4
+    first_seen: 1794449714.0295117
+    last_seen: 1794449714.6315215
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 23449.51496887207
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 29
+    label: "laptop"
+    votes: {"laptop": 2}
+    name: ""
+    caption: ""
+    centre: [4.6000454249889193, -6.4993280103878766]
+    size: [0.66803602882507374, 0.54956471000987328, 0.19999999999999996]
+    yaw: 1.3631021458075709
+    observations: 2
+    first_seen: 1794449714.0295117
+    last_seen: 1794449714.6315215
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 4934.5556387901306
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 30
+    label: "mug"
+    votes: {"mug": 4}
+    name: ""
+    caption: ""
+    centre: [5.712309205808463, -6.7847657846028868]
+    size: [0.20708656012092863, 0.19677635069746202, 0.16000000000000003]
+    yaw: 1.3631021458075709
+    observations: 4
+    first_seen: 1794449714.0295117
+    last_seen: 1794449714.6315215
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 3670.0300991535187
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 31
+    label: "toy robot"
+    votes: {"toy robot": 4}
+    name: ""
+    caption: ""
+    centre: [5.5253161433315086, -6.398043423704717]
+    size: [0.10923566015265873, 0.10923566015265784, 0.12]
+    yaw: 1.3631021458075709
+    observations: 4
+    first_seen: 1794449714.0295117
+    last_seen: 1794449714.6315215
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 790.62604904174805
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 32
+    label: "tray"
+    votes: {"tray": 2}
+    name: ""
+    caption: ""
+    centre: [4.3936299540520398, -6.1702283533685849]
+    size: [0.20480991444690574, 0.1739172853303472, 0.07999999999999996]
+    yaw: 1.3631021458075709
+    observations: 2
+    first_seen: 1794449714.0295117
+    last_seen: 1794449714.6315215
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 687.05577850341797
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 33
+    label: "shelf"
+    votes: {"shelf": 2}
+    name: ""
+    caption: ""
+    centre: [2.1063126201491555, -4.0382213269492935]
+    size: [1.0012785200514758, 0.52340878039451555, 1.72]
+    yaw: 1.3631021458075709
+    observations: 2
+    first_seen: 1794449714.0295117
+    last_seen: 1794449714.6315215
+    misses: 0
+    top_seen: false
+    state: active
+    best_view_score: 3354.5975779294968
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 34
+    label: "cardboard box"
+    votes: {"cardboard box": 2}
+    name: ""
+    caption: ""
+    centre: [2.174778818032157, -4.2531984963789524]
+    size: [0.14016628842305545, 0.30601201085012164, 0.35999999999999999]
+    yaw: 1.3631021458075709
+    observations: 2
+    first_seen: 1794449714.0295117
+    last_seen: 1794449714.6315215
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 112.46907799243928
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 35
+    label: "sofa"
+    votes: {"sofa": 5}
+    name: ""
+    caption: ""
+    centre: [-1.9747330919608892, -2.4546429708767596]
+    size: [0.92870117953706366, 1.8556591321024336, 0.72000000000000008]
+    yaw: 1.3631021458075709
+    observations: 4
+    first_seen: 1794449755.0295064
+    last_seen: 1794449756.1291177
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 44278.802675628664
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 36
+    label: "coffee table"
+    votes: {"coffee table": 5}
+    name: ""
+    caption: ""
+    centre: [-2.2323465823518376, -3.7030385762174642]
+    size: [0.8409683098829519, 1.2376231040224175, 0.40000000000000002]
+    yaw: 1.3631021458075709
+    observations: 4
+    first_seen: 1794449755.0295064
+    last_seen: 1794449756.1291177
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 60761.2824010849
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 37
+    label: "mug"
+    votes: {"mug": 5}
+    name: ""
+    caption: ""
+    centre: [-2.559999942779541, -3.4800000190734868]
+    size: [0.18216544488014638, 0.16566912578054646, 0.16000000000000003]
+    yaw: 1.3631021458075709
+    observations: 4
+    first_seen: 1794449755.0295064
+    last_seen: 1794449756.1291177
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 1279.95849609375
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 38
+    label: "bowl"
+    votes: {"bowl": 5}
+    name: ""
+    caption: ""
+    centre: [-1.9000000357627869, -3.7799999713897705]
+    size: [0.21305763198871561, 0.21305772405462295, 0.12000000000000005]
+    yaw: 1.3631021458075709
+    observations: 4
+    first_seen: 1794449755.0295064
+    last_seen: 1794449756.1291177
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 3771.2544679641724
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 39
+    label: "potted plant"
+    votes: {"potted plant": 3}
+    name: ""
+    caption: ""
+    centre: [-5.8785429990258731, -4.4425109303944064]
+    size: [0.88065810045948623, 0.78650734838533309, 0.44]
+    yaw: 1.3631021458075709
+    observations: 3
+    first_seen: 1794449755.0295064
+    last_seen: 1794449755.7324138
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 7293.9122647047043
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 40
+    label: "bookshelf"
+    votes: {"bookshelf": 32}
+    name: ""
+    caption: ""
+    centre: [9.4166377169345097, 1.8091378266318616]
+    size: [1.129782267454809, 0.42540947668160894, 1.6000000000000001]
+    yaw: 1.3631021458075709
+    observations: 28
+    first_seen: 1794449798.6291144
+    last_seen: 1794450027.1289406
+    misses: 0
+    top_seen: false
+    state: active
+    best_view_score: 23891.416528224945
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 42
+    label: "dustbin"
+    votes: {"dustbin": 14}
+    name: ""
+    caption: ""
+    centre: [9.0551141054159334, -0.64318496462183417]
+    size: [0.24394994490541941, 0.22955488426720458, 0.36000000000000004]
+    yaw: 1.3631021458075709
+    observations: 12
+    first_seen: 1794449845.5283635
+    last_seen: 1794450023.5290189
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 3183.4236352443695
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 43
+    label: "shelf"
+    votes: {"shelf": 20}
+    name: ""
+    caption: ""
+    centre: [10.695649033429175, -7.9653661298899054]
+    size: [0.7428874110207131, 2.3534819185657829, 1.3200000000000001]
+    yaw: 1.3631021458075709
+    observations: 14
+    first_seen: 1794449868.5277271
+    last_seen: 1794449896.1303225
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 120230.78835296631
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 44
+    label: "cardboard box"
+    votes: {"cardboard box": 17}
+    name: ""
+    caption: ""
+    centre: [10.218019723501104, -7.8595828680164157]
+    size: [0.53038226519727605, 0.47264505002285956, 0.40000000000000002]
+    yaw: 1.3631021458075709
+    observations: 11
+    first_seen: 1794449868.5277271
+    last_seen: 1794449892.6335196
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 34431.430362462997
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 45
+    label: "crate"
+    votes: {"crate": 6}
+    name: ""
+    caption: ""
+    centre: [8.6942635070227823, -7.5672206667800612]
+    size: [0.47054400943551572, 0.57146818997722004, 0.28000000000000003]
+    yaw: 1.3631021458075709
+    observations: 5
+    first_seen: 1794449879.3291674
+    last_seen: 1794449880.7294261
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 24962.704144477844
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 46
+    label: "armchair"
+    votes: {"armchair": 46}
+    name: ""
+    caption: ""
+    centre: [14.255664737021116, 0.25609790370352969]
+    size: [0.85390411643961084, 1.0146908229645379, 1.0800000000000001]
+    yaw: 1.3631021458075709
+    observations: 34
+    first_seen: 1794449925.1282229
+    last_seen: 1794450016.1303165
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 64536.803109228611
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 47
+    label: "bed"
+    votes: {"bed": 30}
+    name: ""
+    caption: ""
+    centre: [13.028345351389698, 2.8163308054543688]
+    size: [0.78056596157663694, 2.0127456914783046, 1.1600000000000001]
+    yaw: 1.3631021458075709
+    observations: 25
+    first_seen: 1794449938.1281199
+    last_seen: 1794450027.1289406
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 79887.675292396554
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+events:
+  - {t: 1794449537.0312107, id: 1, kind: appeared, label: "dining table", at: [-1.7036416395907392, 2.8176261285535471]}
+  - {t: 1794449537.0312107, id: 2, kind: appeared, label: "chair", at: [-2.8478542318665041, 2.1627285199248667]}
+  - {t: 1794449537.0312107, id: 3, kind: appeared, label: "chair", at: [-1.8611296879773547, 1.9844527482474779]}
+  - {t: 1794449549.0294104, id: 4, kind: appeared, label: "chair", at: [-1.477232183431108, 3.9531339765684521]}
+  - {t: 1794449549.0294104, id: 5, kind: appeared, label: "bowl", at: [-1.7695551543299977, 3.1346575647137001]}
+  - {t: 1794449549.5295115, id: 7, kind: appeared, label: "chair", at: [-2.408070879456973, 4.1617006283799238]}
+  - {t: 1794449571.0294144, id: 8, kind: appeared, label: "counter", at: [-1.812842248628656, 5.9437796640380043]}
+  - {t: 1794449571.0294144, id: 9, kind: appeared, label: "stove", at: [-0.22623212172191653, 5.6602400739018615]}
+  - {t: 1794449571.0294144, id: 10, kind: appeared, label: "dustbin", at: [0.39914965028911886, 5.715964563344321]}
+  - {t: 1794449571.0294144, id: 12, kind: appeared, label: "fridge", at: [-3.425444494296122, 6.1737914008729806]}
+  - {t: 1794449571.0294144, id: 13, kind: appeared, label: "microwave", at: [-2.7121690881920704, 6.2120671101554539]}
+  - {t: 1794449571.0294144, id: 14, kind: appeared, label: "kettle", at: [-1.5959645151221973, 5.8991496928569376]}
+  - {t: 1794449571.0294144, id: 15, kind: appeared, label: "box", at: [-2.2559645413482405, 5.8791497119304248]}
+  - {t: 1794449598.5293188, id: 16, kind: appeared, label: "dining table", at: [-2.875964522063438, 3.5791496353360515]}
+  - {t: 1794449603.0353184, id: 1, kind: merged, label: "dining table", at: [-1.9374253526723635, 2.8373108118810917], other: 16}
+  - {t: 1794449603.0353184, id: 16, kind: moved, label: "dining table", at: [-2.1751692751897025, 2.9978301722573484]}
+  - {t: 1794449622.5293703, id: 17, kind: appeared, label: "armchair", at: [-4.6391338549323384, -3.1358893349864374]}
+  - {t: 1794449626.5351155, id: 18, kind: appeared, label: "cabinet", at: [-3.405279709044819, -5.0799608772513221]}
+  - {t: 1794449626.6352081, id: 19, kind: appeared, label: "toy elephant", at: [-3.4182992712729572, -4.9719291208434537]}
+  - {t: 1794449676.6313403, id: 20, kind: appeared, label: "bed", at: [5.7172841258256497, 3.5616456967064147]}
+  - {t: 1794449676.6313403, id: 22, kind: appeared, label: "wardrobe", at: [8.3362439891956068, 3.1323622194085594]}
+  - {t: 1794449676.6313403, id: 23, kind: appeared, label: "nightstand", at: [4.8339843983637492, 4.721267696618713]}
+  - {t: 1794449676.6313403, id: 24, kind: appeared, label: "clock", at: [4.8040354014312996, 4.7191493876811563]}
+  - {t: 1794449676.6313403, id: 25, kind: appeared, label: "nightstand", at: [7.0146180759130097, 4.3042754503870704]}
+  - {t: 1794449676.6313403, id: 26, kind: appeared, label: "toy dinosaur", at: [7.0799999237060547, 4.1799998283386239]}
+  - {t: 1794449677.6292365, id: 21, kind: appeared, label: "nightstand", at: [7.2008502117756308, 4.084035372821071]}
+  - {t: 1794449677.6292365, id: 21, kind: merged, label: "nightstand", at: [7.2008502117756308, 4.084035372821071], other: 25}
+  - {t: 1794449714.1273665, id: 27, kind: appeared, label: "desk", at: [5.3529727055764056, -6.7384407767129648]}
+  - {t: 1794449714.1273665, id: 28, kind: appeared, label: "chair", at: [5.0610671471460673, -5.8149368169687206]}
+  - {t: 1794449714.1273665, id: 30, kind: appeared, label: "mug", at: [5.695964588431103, -6.7791496169856247]}
+  - {t: 1794449714.1273665, id: 31, kind: appeared, label: "toy robot", at: [5.5048858516255104, -6.4168150296894231]}
+  - {t: 1794449714.6315215, id: 29, kind: appeared, label: "laptop", at: [4.6882482194982025, -6.5259528466063195]}
+  - {t: 1794449714.6315215, id: 32, kind: appeared, label: "tray", at: [4.3936299540520398, -6.1702283533685849]}
+  - {t: 1794449714.6315215, id: 33, kind: appeared, label: "shelf", at: [2.085102405976861, -4.4157873264506016]}
+  - {t: 1794449714.6315215, id: 34, kind: appeared, label: "cardboard box", at: [2.1374487730946048, -4.2721063618614794]}
+  - {t: 1794449755.6291201, id: 35, kind: appeared, label: "sofa", at: [-1.9881336345199989, -2.568783377885302]}
+  - {t: 1794449755.6291201, id: 36, kind: appeared, label: "coffee table", at: [-2.2055197002963958, -3.66619289729578]}
+  - {t: 1794449755.6291201, id: 37, kind: appeared, label: "mug", at: [-2.559999942779541, -3.4800000190734868]}
+  - {t: 1794449755.6291201, id: 38, kind: appeared, label: "bowl", at: [-1.8991496307178939, -3.7759645102481678]}
+  - {t: 1794449755.6294196, id: 39, kind: appeared, label: "potted plant", at: [-5.8406337532423516, -4.523007762882469]}
+  - {t: 1794449799.4293203, id: 40, kind: appeared, label: "bookshelf", at: [9.5018780937227287, 1.6238188853771349]}
+  - {t: 1794449799.6293318, id: 41, kind: appeared, label: "bookshelf", at: [9.4141258081919137, 1.8423111208513714]}
+  - {t: 1794449799.6293318, id: 41, kind: merged, label: "bookshelf", at: [9.4141258081919137, 1.8423111208513714], other: 40}
+  - {t: 1794449846.1292264, id: 42, kind: appeared, label: "dustbin", at: [9.0591500171062052, -0.66403544553873739]}
+  - {t: 1794449869.0277169, id: 43, kind: appeared, label: "shelf", at: [11.122689058950243, -8.0174255642640446]}
+  - {t: 1794449869.0277169, id: 44, kind: appeared, label: "cardboard box", at: [10.396992361517825, -7.9193662473585036]}
+  - {t: 1794449879.928026, id: 45, kind: appeared, label: "crate", at: [8.6936296679497431, -7.5702284487360156]}
+  - {t: 1794449925.3288164, id: 46, kind: appeared, label: "armchair", at: [14.140889563631166, 0.3893152235562245]}
+  - {t: 1794449940.9282224, id: 47, kind: appeared, label: "bed", at: [13.088008143979177, 2.7678151125420465]}

@@ -1,0 +1,32 @@
+{
+  "input": "/home/pc/scans.pcd",
+  "aligned_crop_bounds": [
+    [
+      -12.0,
+      -4.0
+    ],
+    [
+      -4.0,
+      4.0
+    ],
+    [
+      -0.2,
+      3.0
+    ]
+  ],
+  "voxel_size": 0.2,
+  "crop_source_points": 184560,
+  "occupied_voxels": 3715,
+  "spawn_in_aligned_frame": [
+    -5.699999999999996,
+    -2.5
+  ],
+  "sample_obstacle_clearance": 4.004996878900163,
+  "scene": "/home/pc/grove-g1/workspace/src/g1_bringup/mjcf/g1_pcd_room_scene.xml",
+  "limitations": [
+    "voxelized measured surfaces, not watertight mesh",
+    "orientation and units unverified",
+    "synthetic collision support is not scanned",
+    "voxel geometry has no robot collisions"
+  ]
+}

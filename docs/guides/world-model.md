@@ -161,6 +161,35 @@ box, and an object seen only once is dropped unconfirmed. YOLOE confuses furnitu
 (desk, cabinet, TV stand) and misses mugs and bowls on tables. A run makes 100 to 250 describe
 calls; Gemini's free tier covers several a day.
 
+## Exploring the office with local vision
+
+The `office` scene reuses the apartment's downloaded assets in a different floor plan. Build
+`g1_bringup` and `g1_navigation` after adding it so their share directories contain the new files.
+Start the local YOLOE and Qwen describer on the host (Docker access is needed):
+
+```bash
+./scripts/serve.sh canopy --detector yoloe --describer openai
+```
+
+In three container terminals, start the scene, the world model and then the exploration tree:
+
+```bash
+ros2 launch g1_bringup bringup.launch.py mode:=mapping nav:=true world:=office \
+  headless:=false rviz:=false arms_at_sides:=true cameras:=head,chest
+
+ros2 launch g1_bringup world_model.launch.py world:=office \
+  world_dir:=/root/data/worlds/office-vision rviz:=true cameras:=head,chest \
+  detector:=true describe:=true \
+  detector_params:=/root/workspace/src/canopy/canopy_perception/config/detector_yoloe.yaml
+
+# Wait until Nav2 is active and activate_arm reports that the arms hang at the sides.
+ros2 launch g1_orchestration mission.launch.py tree:=explore.xml groot2_port:=0
+```
+
+Choose a new `world_dir` for each exploration from an empty map. The labels come from camera
+inference; the scene's generated truth file is not used. The corridor is 2.28 m clear and the
+doorways are at least 1.8 m wide.
+
 ## What the camera cannot see
 
 The D435i is pitched 47.6° down on a head that cannot turn. Standing, it sees floor only 0.3 to

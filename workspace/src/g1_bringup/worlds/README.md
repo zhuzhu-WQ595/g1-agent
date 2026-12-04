@@ -1,8 +1,13 @@
 # worlds
 
-Floor plans that `tools/build_world.py` turns into simulator worlds. There is one so far,
-`apartment`: five furnished rooms and a hallway, about 20 by 12 m, for the semantic map and
-camera-coverage exploration.
+Floor plans that `tools/build_world.py` turns into simulator worlds:
+
+- `apartment`: five furnished rooms and a hallway, about 20 by 12 m.
+- `office`: reception, meeting room, workstations, staff kitchen and archive off a central
+  corridor, 18 by 12 m, with 39 props. The robot starts at the origin in reception; doorways
+  are 1.8 to 2.0 m wide. It reuses the assets credited below.
+
+Both support semantic mapping and camera-coverage exploration.
 
 ```bash
 ./scripts/setup-world-assets.sh    # on the host, once
@@ -10,6 +15,17 @@ ros2 launch g1_bringup bringup.launch.py world:=apartment mode:=localization nav
 ```
 
 ## Files
+
+The office uses the same file set with `office` in place of `apartment`. Regenerate it with:
+
+```bash
+~/ref/grove-worldgen/.venv/bin/python workspace/src/g1_bringup/tools/build_world.py \
+  --plan workspace/src/g1_bringup/worlds/office.yaml
+```
+
+For exploration use `world:=office mode:=mapping` and a new `world_dir`. The generated
+`office.truth.yaml` and rasterised map are evaluation/localization aids: real visual exploration
+with `detector:=true` does not read their object labels or start from that map.
 
 | File | |
 |---|---|

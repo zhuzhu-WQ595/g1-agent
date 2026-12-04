@@ -13,7 +13,7 @@
     filter_size_map: 0.2
     cube_side_length: 1000.0
     runtime_pos_log_enable: false
-    map_file_path: "./test.pcd"
+    map_file_path: "/root/data/sim_scan.pcd"
 
     common:
       lid_topic: "/livox/custom_msg"
@@ -49,11 +49,11 @@
     publish:
       path_en: false
       effect_map_en: false
-      map_en: false
+      map_en: true
       scan_publish_en: true
       dense_publish_en: false
       scan_bodyframe_pub_en: false
 
     pcd_save:
-      pcd_save_en: false
+      pcd_save_en: true
       interval: -1

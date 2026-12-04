@@ -39,3 +39,8 @@ workspace/src/.vscode/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Runtime logs
+log/
+MUJOCO_LOG.TXT
+workspace/MUJOCO_LOG.TXT

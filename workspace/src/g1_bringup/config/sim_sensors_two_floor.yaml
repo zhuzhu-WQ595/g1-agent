@@ -1,0 +1,16 @@
+enabled: true
+rate_hz: 10.0
+azimuth_steps: 360
+elevation_steps: 32
+range_max: 40.0
+imu_rate_hz: 200.0
+socket_path: /tmp/g1_sensors.sock
+cameras:
+  - name: head
+    mjcf: d435i
+  - name: chest
+    mjcf: chest_d435i
+    enabled: false
+object_bodies: []
+grasp_weld:
+  enabled: false

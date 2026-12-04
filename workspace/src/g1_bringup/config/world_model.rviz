@@ -6,7 +6,7 @@ Panels:
       Expanded:
         - /World model1
       Splitter Ratio: 0.550000011920929
-    Tree Height: 446
+    Tree Height: 125
   - Class: rviz_common/Views
     Expanded:
       - /Current View1
@@ -114,12 +114,12 @@ Visualization Manager:
           Name: Rooms, objects, next viewpoint
           Namespaces:
             camera_view: true
+            doorways: true
+            object_names: true
+            objects: true
             room_areas: true
             room_names: true
             room_outlines: true
-            viewpoint: true
-            visit_numbers: true
-            visited: true
           Topic:
             Depth: 1
             Durability Policy: Volatile
@@ -620,7 +620,7 @@ Visualization Manager:
   Value: true
   Views:
     Current:
-      Angle: 0
+      Angle: -0.07500006258487701
       Class: rviz_default_plugins/TopDownOrtho
       Enable Stereo Rendering:
         Stereo Eye Separation: 0.05999999865889549
@@ -630,7 +630,7 @@ Visualization Manager:
       Invert Z Axis: false
       Name: Current View
       Near Clip Distance: 0.009999999776482582
-      Scale: 55
+      Scale: 36.94123458862305
       Target Frame: <Fixed Frame>
       Value: TopDownOrtho (rviz_default_plugins)
       X: 5
@@ -643,12 +643,12 @@ Window Geometry:
     collapsed: false
   Head camera:
     collapsed: false
-  Height: 1545
+  Height: 1016
   Hide Left Dock: false
   Hide Right Dock: false
-  QMainWindow State: 000000ff00000000fd00000002000000000000019b000003b9fc0200000002fb000000100044006900730070006c00610079007301000002350000023f000000c700fffffffb0000000a00560069006500770073010000047a00000174000000a000ffffff0000000200000f00000001f4fc0100000002fb000000160048006500610064002000630061006d0065007200610100000000000007370000008500fffffffb0000001800430068006500730074002000630061006d006500720061010000073d000007c30000008800ffffff00000d5f000003b900000004000000040000000800000008fc0000000100000002000000010000000a0054006f006f006c00730100000000ffffffff0000000000000000
+  QMainWindow State: 000000ff00000000fd00000002000000000000019b000001a8fc0200000002fb000000100044006900730070006c0061007900730100000235000000fe000000c700fffffffb0000000a005600690065007700730100000339000000a4000000a000ffffff000000020000073a000001f4fc0100000002fb000000160048006500610064002000630061006d0065007200610100000000000003780000008500fffffffb0000001800430068006500730074002000630061006d006500720061010000037e000003bc0000008800ffffff00000599000001a800000004000000040000000800000008fc0000000100000002000000010000000a0054006f006f006c00730100000000ffffffff0000000000000000
   Views:
     collapsed: false
-  Width: 3840
-  X: 0
+  Width: 1850
+  X: 70
   Y: 27

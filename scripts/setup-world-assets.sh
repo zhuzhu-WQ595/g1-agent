@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 #
 # Fetches the apartment world's third-party meshes and textures into workspace/assets/ and
-# converts them for MuJoCo. world:=apartment needs them; every other world runs without.
+# converts them for MuJoCo. world:=apartment and world:=office need them; other worlds run without.
 #
 #   ./scripts/setup-world-assets.sh
 #   ./scripts/setup-world-assets.sh --only ph_sofa_02 --force

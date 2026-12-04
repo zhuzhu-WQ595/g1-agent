@@ -1,0 +1,1117 @@
+version: 1
+grid: {resolution: 0.05000000074505806, origin_x: -5.5110455299999996, origin_y: -6.0000725700000004, width: 401, height: 241}
+next_room: 63
+next_object: 249
+voxel: 0.040000000000000001
+rooms:
+  - {id: "R4", name: "room D", type: "office", type_confidence: 0.99445029749788494, type_source: "objects", x: 6.0956191989121882, y: -3.3923552602862785, checked: true, outline: [[9.4139546923998303, -1.0750724966117815], [6.763954652911754, -1.0750724966117815], [6.5639546499315218, -0.92507249437660732], [5.5139546342853025, -0.92507249437660732], [5.3139546313050703, -1.0750724966117815], [2.6639545918169931, -1.0750724966117815], [2.6639545918169931, -2.7750725219437555], [3.1639545992675737, -2.7750725219437555], [3.1639545992675737, -3.9250725390800909], [2.6639545918169931, -3.975072539825149], [2.6639545918169931, -5.8250725673922972], [4.9639546260896639, -5.8250725673922972], [5.0139546268347219, -5.5250725629219488], [7.0639546573821024, -5.4750725621768908], [7.1139546581271604, -5.8750725681373552], [9.3639546916547722, -5.8250725673922972]]}
+  - {id: "R6", name: "room F", type: "storage room", type_confidence: 1, type_source: "operator", x: 11.980992605829355, y: -3.2756680510806584, checked: true, outline: [[10.663954711026282, -5.8750725681373552], [10.763954712516398, -5.6250725644120649], [10.96395471549663, -5.675072565157123], [10.763954712516398, -5.5250725629219488], [10.813954713261456, -5.1250725569614843], [13.213954749024243, -5.1250725569614843], [13.313954750514359, -5.5250725629219488], [13.213954749024243, -5.6250725644120649], [13.363954751259417, -5.7250725659021811], [13.363954751259417, -5.8750725681373552], [14.363954766160578, -5.8750725681373552], [14.413954766905636, -4.3250725450405554], [14.013954760945172, -4.1750725428053812], [14.013954760945172, -3.0250725256690458], [14.413954766905636, -2.9750725249239878], [14.363954766160578, -1.0750724966117815], [11.613954725182385, -0.97507249512166538], [11.463954722947211, -1.0750724966117815], [9.6639546961251206, -1.0750724966117815], [9.6639546961251206, -5.8750725681373552]]}
+  - {id: "R1", name: "room A", type: "living room", type_confidence: 1, type_source: "operator", x: -1.2476903159760004, y: -0.013513255182422261, checked: true, outline: [[-2.7360454886492773, -5.7750725666472391], [-2.7360454886492773, -5.4250725614318327], [-2.6860454879042193, -5.5250725629219488], [-2.5860454864141031, -5.4250725614318327], [-0.786045459592013, -5.4250725614318327], [-0.38604545363154852, -5.3250725599417166], [-0.18604545065131628, -5.4250725614318327], [-0.23604545139637434, -5.8250725673922972], [2.3639545873466448, -5.8250725673922972], [2.4139545880917028, -0.8250724928864912], [2.7139545925620512, -0.52507248841614285], [2.8639545947972254, -0.12507248245567837], [2.8139545940521673, 0.47492752648501835], [2.4139545880917028, 0.97492753393559894], [2.4639545888367609, 5.9249276076963469], [-0.98604546257224523, 5.9749276084414049], [-1.0360454633173033, 5.4749276009908243], [-1.9860454774734064, 5.5249276017358824], [-2.2860454819437548, 5.3749275995007082], [-4.3860455132361933, 5.3249275987556501], [-4.4860455147263094, 5.0249275942853018], [-5.2860455266472384, 5.0249275942853018], [-5.3360455273922964, -0.72507249139637509], [-4.7360455184515997, -0.77507249214143314], [-4.7360455184515997, -2.1750725130030588], [-5.3360455273922964, -2.2250725137481169], [-5.3360455273922964, -5.2250725584516005], [-5.2860455266472384, -4.9250725539812521], [-4.6360455169614836, -4.9250725539812521], [-4.5360455154713675, -5.675072565157123], [-4.6360455169614836, -5.7250725659021811]]}
+  - {id: "R8", name: "room H", type: "hallway", type_confidence: 0.80000000000000004, type_source: "objects", x: 8.6181295331927679, y: 0.016424327118444933, checked: true, outline: [[14.413954766905636, 0.82492753170042477], [12.163954733378024, 0.82492753170042477], [12.113954732632966, 0.97492753393559894], [11.563954724437327, 0.82492753170042477], [11.013954716241688, 0.97492753393559894], [10.96395471549663, 0.82492753170042477], [6.2139546447161154, 0.87492753244548283], [6.1639546439710573, 1.024927534680657], [5.6139546357754186, 0.87492753244548283], [4.9639546260896639, 1.024927534680657], [4.9139546253446058, 0.87492753244548283], [2.6139545910719351, 0.87492753244548283], [2.8639545947972254, 0.47492752648501835], [2.9139545955422834, -0.12507248245567837], [2.563954590326877, -0.77507249214143314], [5.3639546320501283, -0.8250724928864912], [5.4139546327951864, -0.92507249437660732], [6.0139546417358831, -0.77507249214143314], [6.6139546506765798, -0.92507249437660732], [6.713954652166696, -0.8250724928864912], [11.413954722202153, -0.8250724928864912], [11.513954723692269, -0.97507249512166538], [12.113954732632966, -0.87507249363154926], [12.563954739338488, -0.97507249512166538], [12.663954740828604, -0.8250724928864912], [14.413954766905636, -0.87507249363154926]]}
+  - {id: "R7", name: "room G", type: "study", type_confidence: 1, type_source: "operator", x: 11.589799655238807, y: 3.4152333546402867, checked: true, outline: [[10.46395470804605, 1.1249275361707731], [11.013954716241688, 1.024927534680657], [14.413954766905636, 1.0749275354257151], [14.413954766905636, 2.9249275629928633], [14.06395476169023, 2.724927560012631], [14.013954760945172, 3.6249275734236761], [14.163954763180346, 3.6749275741687342], [14.463954767650694, 3.4749275711885019], [14.463954767650694, 5.8249276062062307], [13.413954752004475, 5.8749276069512888], [13.163954748279185, 5.4749276009908243], [11.21395471922192, 5.4749276009908243], [11.163954718476862, 5.8749276069512888], [8.7139546819690175, 5.8749276069512888], [8.7139546819690175, 4.4249275853446051], [9.1139546879294819, 4.374927584599547], [9.1139546879294819, 3.2749275682082697], [8.7139546819690175, 3.2249275674632116], [8.7139546819690175, 1.1249275361707731]]}
+  - {id: "R3", name: "room C", type: "bedroom", type_confidence: 0.94999998807907104, type_source: "describer", x: 5.5076039774230896, y: 3.2316779958903461, checked: true, outline: [[2.7139545925620512, 1.824927546601586], [3.3139546015027479, 1.824927546601586], [3.363954602247806, 1.1249275361707731], [8.4139546774986691, 1.1249275361707731], [8.4639546782437272, 3.3749275696983858], [7.4139546625975088, 3.3749275696983858], [7.3139546611073927, 3.4749275711885019], [7.3139546611073927, 5.174927596520476], [7.4639546633425669, 5.2749275980105921], [8.2639546752634949, 5.2749275980105921], [8.2639546752634949, 5.8749276069512888], [5.6139546357754186, 5.9249276076963469], [5.7139546372655348, 5.8249276062062307], [5.6639546365204767, 3.9249275778940245], [4.1639546141687349, 3.8249275764039083], [4.0639546126786188, 3.9249275778940245], [4.0639546126786188, 5.4749276009908243], [3.5639546052280382, 5.4749276009908243], [3.413954602992864, 5.9249276076963469], [2.7639545933071092, 5.9249276076963469], [2.6639545918169931, 1.7249275451114698]]}
+objects:
+  - id: 1
+    label: "scissors"
+    votes: {"chair": 0.509765625, "ironing board": 1.59912109, "scissors": 3.38818359}
+    name: ""
+    caption: ""
+    centre: [0.2799999937415123, 0]
+    size: [0.31999998629093168, 0.40000001430511473, 0.12000000000000011]
+    yaw: 0
+    observations: 6
+    first_seen: 1790574879.7835202
+    last_seen: 1790574881.1778324
+    misses: 4
+    top_seen: true
+    state: removed
+    best_view_score: 11253.5185546875
+    operator_label: ""
+    operator_named: false
+    removed_by: "removed by hand: nothing there"
+    box_pinned: false
+    checked: true
+  - id: 3
+    label: "chair"
+    votes: {"bench": 0.373779297, "chair": 57.1687012, "refrigerator": 4.50439453, "stool": 1.44482422}
+    name: "chair"
+    caption: "A dark brown upholstered dining chair with a high tufted back and slender dark wooden legs."
+    centre: [-3.2360454960998579, 1.8249275462290568]
+    size: [0.45000000819563862, 0.65000001043081279, 1]
+    yaw: 0
+    observations: 70
+    first_seen: 1790574891.6839433
+    last_seen: 1790577233.6777554
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 92418.623434465553
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 4
+    label: "chair"
+    votes: {"chair": 55.8212891, "laptop": 2.77368164}
+    name: "chair"
+    caption: "The chair is upholstered in dark brown fabric with a rolled back and dark wooden legs."
+    centre: [-2.2360454811986967, 1.7749275454839988]
+    size: [0.45000000819563862, 0.55000000894069667, 1]
+    yaw: 0
+    observations: 64
+    first_seen: 1790574891.6839433
+    last_seen: 1790577233.6777554
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 57561.819662537891
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 9
+    label: "dining table"
+    votes: {"bed": 1.82421875, "bench": 1.66967773, "blanket": 1.51245117, "book": 5.35473633, "bottle": 1.19482422, "bowl": 27.0917969, "cabinet": 0.332763672, "chair": 4.60888672, "chessboard": 1.05273438, "coffee table": 2.9597168, "desk": 10.4230957, "dining table": 25.2568359, "knife": 0.336425781, "mug": 5.16723633, "plate": 2.26538086, "shelf": 1.75073242, "sofa": 0.498046875, "towel": 2.96826172}
+    name: "dining table"
+    caption: "A wooden dining table partially covered with a blue and white checkered tablecloth."
+    centre: [-2.7552403820455451, 2.6785149408688755]
+    size: [1.9550000000000001, 1.2048000000000001, 0.84000000000000008]
+    yaw: -0.0050678679800122738
+    observations: 150
+    first_seen: 1790574891.6839433
+    last_seen: 1790577233.6777554
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 90980.175012869295
+    operator_label: "dining table"
+    operator_named: false
+    removed_by: ""
+    box_pinned: true
+    checked: true
+  - id: 11
+    label: "microwave"
+    votes: {"microwave": 1.81835938}
+    name: ""
+    caption: ""
+    centre: [-3.1799999475479126, 3.7999999523162842]
+    size: [0.28000000953674314, 0.079999961853027352, 0.040000000000000036]
+    yaw: 0
+    observations: 2
+    first_seen: 1790574898.8799365
+    last_seen: 1790574899.3838646
+    misses: 10
+    top_seen: true
+    state: removed
+    best_view_score: 1203.2594773237361
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+  - id: 13
+    label: "oven"
+    votes: {"door": 0.445556641, "microwave": 1.25073242, "oven": 21.2314453, "piano": 0.781738281, "refrigerator": 1.11865234, "stove": 2.35595703}
+    name: "oven"
+    caption: "A white and black freestanding gas range with a large glass door and multiple knobs."
+    centre: [-1.4632208204032551, 5.6417194759397651]
+    size: [0.74329999999999996, 0.67530000000000001, 0.92000000000000004]
+    yaw: -0.003312778317571847
+    observations: 35
+    first_seen: 1790574898.8799365
+    last_seen: 1790577208.8777158
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 73711.272624859703
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: true
+    checked: true
+  - id: 14
+    label: "chair"
+    votes: {"chair": 48.3024902, "microwave": 2.56689453, "refrigerator": 2.89355469, "rug": 0.399902344, "stool": 1.21435547, "umbrella": 0.51953125}
+    name: "chair"
+    caption: "The object is a dark brown upholstered dining chair with black wooden legs and a rolled top backrest."
+    centre: [-3.2700352542140729, 3.5876937697294231]
+    size: [0.43359999999999999, 0.57640000000000002, 1]
+    yaw: -0.003312778317571847
+    observations: 79
+    first_seen: 1790574898.8799365
+    last_seen: 1790577233.6777554
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 81442.212291694537
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: true
+    checked: true
+  - id: 16
+    label: "chair"
+    votes: {"chair": 47.9733887, "chessboard": 0.577636719, "refrigerator": 1.56494141, "rug": 0.870361328, "stool": 0.546875}
+    name: "chair"
+    caption: "A partial view of a dark chair with curved wooden legs."
+    centre: [-2.2700407414591455, 3.5843809974711958]
+    size: [0.43359999999999999, 0.57640000000000002, 1]
+    yaw: -0.003312778317571847
+    observations: 70
+    first_seen: 1790574898.8799365
+    last_seen: 1790577233.6777554
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 45266.723971667234
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: true
+    checked: true
+  - id: 21
+    label: "bed"
+    votes: {"bed": 31.2919922, "bench": 2.95825195, "cabinet": 0.5390625, "chair": 0.303955078, "crib": 0.449462891, "desk": 0.672607422, "door": 1.28613281, "dresser": 2.01855469, "mirror": 1.42089844, "pillow": 9.15161133, "stool": 0.325927734}
+    name: "bed"
+    caption: "A wooden four-poster bed with carved gothic details and white bedding."
+    centre: [4.8139546238544897, 4.8999275924226566]
+    size: [1.3500000201165676, 1.9000000283122063, 1.52]
+    yaw: 0
+    observations: 70
+    first_seen: 1790574934.7756655
+    last_seen: 1790577107.8779168
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 91433.556511436153
+    operator_label: "bed"
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 24
+    label: "coffee table"
+    votes: {"coffee table": 34.4863281, "desk": 1.98681641, "nightstand": 0.638671875, "stool": 1.32519531}
+    name: "coffee table"
+    caption: "A modern coffee table with a grey top and wooden legs featuring a light blue bowl on top."
+    centre: [-1.486045470395355, -3.8500725379625038]
+    size: [1.1500000178813934, 0.60000001043081275, 0.52000000000000002]
+    yaw: 0
+    observations: 36
+    first_seen: 1790575026.6756561
+    last_seen: 1790577171.277627
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 64751.219505819026
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 25
+    label: "bowl"
+    votes: {"bowl": 32.9145508}
+    name: "bowl"
+    caption: "A light blue ceramic bowl with a visible crack across the interior."
+    centre: [-1.1613393221292383, -3.9442624377937507]
+    size: [0.15690000000000001, 0.15720000000000001, 0.12000000000000005]
+    yaw: -0.0059340708165601412
+    observations: 31
+    first_seen: 1790575026.6756561
+    last_seen: 1790575935.7777345
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 3128.9850472602993
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: true
+    checked: true
+  - id: 26
+    label: "sofa"
+    votes: {"bench": 4.52441406, "chair": 13.9995117, "pillow": 0.348632812, "radiator": 6.82910156, "shelf": 1.18896484, "sofa": 23.5593262, "stool": 2.11938477, "tv stand": 0.52734375, "umbrella": 0.803222656}
+    name: "sofa"
+    caption: "A dark green tufted sofa with a curved wooden frame and legs."
+    centre: [-1.4610454696502968, -2.6500725200811104]
+    size: [1.8000000283122062, 0.80000001341104499, 0.72000000000000008]
+    yaw: 0
+    observations: 73
+    first_seen: 1790575026.6756561
+    last_seen: 1790577171.277627
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 71442.784273246187
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 27
+    label: "mug"
+    votes: {"mug": 15.9980469}
+    name: "mug"
+    caption: "A ceramic mug with a grey exterior, white interior, and a light-colored handle."
+    centre: [-1.8604368921480912, -3.7901112535824861]
+    size: [0.17049606288468722, 0.16618915448563321, 0.16000000000000003]
+    yaw: -0.0050678679800122738
+    observations: 24
+    first_seen: 1790575026.6756561
+    last_seen: 1790577171.277627
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 693.06475562858395
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: true
+    checked: true
+  - id: 28
+    label: "armchair"
+    votes: {"bench": 0.781494141, "chair": 39.0397949, "pillow": 2.07470703, "sofa": 1.12060547}
+    name: "armchair"
+    caption: "A black armchair with a wooden frame and armrests."
+    centre: [-3.9860455072757288, -4.025072540570207]
+    size: [0.95000001564621916, 1.0500000171363353, 1.04]
+    yaw: 0
+    observations: 49
+    first_seen: 1790575026.6759558
+    last_seen: 1790575954.6779437
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 76261.571836362709
+    operator_label: "armchair"
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 29
+    label: "cabinet"
+    votes: {"bed": 0.435791016, "bench": 7.20898438, "cabinet": 0.51953125, "chair": 0.958007812, "desk": 5.8828125, "dresser": 0.486328125, "radiator": 3.35888672, "tv stand": 0.486328125}
+    name: "media console"
+    caption: "A long wooden counter featuring slatted panels and rounded corners."
+    centre: [-1.4860454700228258, -5.5225725628846956]
+    size: [2.4500000365078449, 0.45500000678002833, 0.76000000000000001]
+    yaw: 0
+    observations: 30
+    first_seen: 1790575030.7816894
+    last_seen: 1790575917.7797382
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 43962.192266504659
+    operator_label: "cabinet"
+    operator_named: true
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 30
+    label: "television"
+    votes: {"microwave": 0.584960938, "television": 5.83178711}
+    name: "television"
+    caption: "A vintage box television with a dark screen, a wooden side panel, and control dials on the front right."
+    centre: [-1.4800000190734863, -5.6000001430511475]
+    size: [0.72000006675720218, 0.48000005722045896, 0.52000000000000013]
+    yaw: 0
+    observations: 13
+    first_seen: 1790575030.782089
+    last_seen: 1790575917.7797382
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 9129.6967346873134
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 31
+    label: "potted plant"
+    votes: {"potted plant": 5.74902344}
+    name: "potted plant"
+    caption: "A green leafy plant in a round brown ceramic pot."
+    centre: [-4.7760455190476465, -5.3500725603142456]
+    size: [0.37000000551342965, 0.70000001043081284, 0.76000000000000001]
+    yaw: 0
+    observations: 7
+    first_seen: 1790575033.7949071
+    last_seen: 1790575954.6779437
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 4631.2361933174543
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 32
+    label: "bookshelf"
+    votes: {"bench": 1.59277344, "book": 0.38671875, "cabinet": 8.92578125, "ladder": 0.871826172, "mirror": 1.44262695, "shelf": 1.38305664, "television": 0.963623047, "tv stand": 1.47436523, "wardrobe": 0.355712891}
+    name: "cabinet"
+    caption: "A wooden cabinet with several empty shelves and a small book sitting on one shelf."
+    centre: [-5.1400001049041748, -1.5400000214576721]
+    size: [0.67999986648559574, 1.4000000143051148, 1.8800000000000001]
+    yaw: 0
+    observations: 33
+    first_seen: 1790575033.7949071
+    last_seen: 1790577225.375916
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 51532.972431628034
+    operator_label: "bookshelf"
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 33
+    label: "armchair"
+    votes: {"cat": 0.704589844, "chair": 31.8947754, "dog": 1.12255859, "stool": 0.592773438}
+    name: "armchair"
+    caption: "An armchair with a dark wooden frame and grey upholstered cushions and backrest."
+    centre: [13.83895475796494, 3.1749275667181536]
+    size: [0.90000001415610309, 0.85000001415610305, 1.0800000000000001]
+    yaw: 0
+    observations: 39
+    first_seen: 1790575080.277765
+    last_seen: 1790576875.8781857
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 115219.83575907815
+    operator_label: "armchair"
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 35
+    label: "crate"
+    votes: {"bench": 2.69848633, "crate": 16, "desk": 1.3347168, "nightstand": 0.844970703, "suitcase": 8.60229492, "toolbox": 1.58251953}
+    name: "storage crate"
+    caption: "A brown wooden chest with rope handles and metal-reinforced corners."
+    centre: [14.10645476232353, -3.6000725342372135]
+    size: [0.36500000543892386, 1.1000000178813933, 0.56000000000000005]
+    yaw: 0
+    observations: 38
+    first_seen: 1790575087.809943
+    last_seen: 1794483578.0542505
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 41422.11769612506
+    operator_label: "crate"
+    operator_named: true
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 40
+    label: "chair"
+    votes: {"chair": 32.3413086, "laptop": 1.77563477, "stool": 1.80664062}
+    name: "chair"
+    caption: "A blue plastic school chair with metal legs."
+    centre: [6.0139546417358831, -4.550072548020788]
+    size: [0.55000000968575469, 0.70000001117587085, 1.04]
+    yaw: 0
+    observations: 33
+    first_seen: 1790575162.7779591
+    last_seen: 1790576398.7779605
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 78776.146049213363
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 46
+    label: "mug"
+    votes: {"bowl": 6.50390625, "mug": 4.30615234}
+    name: "mug"
+    caption: "A teal ceramic mug with a visible handle."
+    centre: [6.5311075624742863, -5.2399325067362765]
+    size: [0.16569999999999999, 0.1255, 0.16000000000000003]
+    yaw: -0.0059340708165601412
+    observations: 17
+    first_seen: 1790575185.8159606
+    last_seen: 1790576398.7779605
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 1475.6729279877618
+    operator_label: "mug"
+    operator_named: false
+    removed_by: ""
+    box_pinned: true
+    checked: true
+  - id: 47
+    label: "desk"
+    votes: {"cabinet": 0.381103516, "chair": 1.21313477, "desk": 24.1030273, "dresser": 0.38671875, "filing cabinet": 0.430175781, "shelf": 1.63842773, "suitcase": 0.988525391, "tv stand": 0.33984375}
+    name: "desk"
+    caption: "A large grey metal desk with multiple drawers on both sides."
+    centre: [6.0038757883612988, -5.4109787956586057]
+    size: [2, 0.94720000000000004, 0.88]
+    yaw: 3.1365247856097809
+    observations: 37
+    first_seen: 1790575162.7779591
+    last_seen: 1790576398.7779605
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 139004.53486041375
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: true
+    checked: true
+  - id: 52
+    label: "kettle"
+    votes: {"kettle": 15.7521973, "lamp": 0.455078125, "paper towel": 0.307373047}
+    name: "kettle"
+    caption: "The kettle is brown with a grey base, spout, and handle."
+    centre: [-2.8546384669648677, 5.615953982669696]
+    size: [0.28022701022696456, 0.22879159550984779, 0.28000000000000014]
+    yaw: -0.0050678679800122738
+    observations: 24
+    first_seen: 1790575284.6779604
+    last_seen: 1790575970.5846915
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 7678.2433186308481
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: true
+    checked: true
+  - id: 53
+    label: "microwave"
+    votes: {"microwave": 15.907959, "toaster": 1.24267578}
+    name: "microwave"
+    caption: "A silver microwave with a black door window and a digital control panel on the right side."
+    centre: [-3.5360455005702063, 5.5674276023691815]
+    size: [0.65000000968575478, 0.36500000543892386, 0.35999999999999999]
+    yaw: 0
+    observations: 21
+    first_seen: 1790575284.6779604
+    last_seen: 1790577214.7779119
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 10291.007881731168
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 54
+    label: "refrigerator"
+    votes: {"dishwasher": 1.48925781, "filing cabinet": 0.441650391, "laptop": 0.30078125, "refrigerator": 15.4621582}
+    name: "refrigerator"
+    caption: "A silver double-door refrigerator with a digital display panel on the right door."
+    centre: [-4.9436323851839736, 5.5232486367402558]
+    size: [0.8609, 0.93620000000000003, 1.8800000000000001]
+    yaw: -0.003312778317571847
+    observations: 25
+    first_seen: 1790575284.6779604
+    last_seen: 1790575851.4836323
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 20491.899318361284
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: true
+    checked: true
+  - id: 56
+    label: "trash can"
+    votes: {"bucket": 0.789306641, "mug": 2.13720703, "trash can": 3.82885742}
+    name: "trash can"
+    caption: "A black cylindrical trash can seen from a high angle."
+    centre: [-0.80000001192092896, 5.7999999523162842]
+    size: [0.31999997138977049, 0.24000028610229493, 0.32000000000000001]
+    yaw: 0
+    observations: 11
+    first_seen: 1790575284.6779604
+    last_seen: 1790577208.8777158
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 4753.2997990376316
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 57
+    label: "counter"
+    votes: {"cabinet": 4.80029297, "countertop": 2.94995117, "door": 0.346923828, "microwave": 1.14916992, "oven": 0.51171875, "shelf": 0.718017578, "window": 0.478515625}
+    name: "kitchen counter"
+    caption: "A light brown countertop piece showing its long, narrow side and textured edge."
+    centre: [-3.1542771428414773, 5.677733137074009]
+    size: [2.6000000000000001, 0.64000000000000001, 1.24]
+    yaw: -0.0059340708165601412
+    observations: 23
+    first_seen: 1790575284.6779604
+    last_seen: 1790577214.7779119
+    misses: 10
+    top_seen: true
+    state: removed
+    best_view_score: 42501.32303327322
+    operator_label: "counter"
+    operator_named: true
+    removed_by: ""
+    box_pinned: true
+    checked: true
+  - id: 64
+    label: "book"
+    votes: {"book": 11.1794434}
+    name: "book"
+    caption: "A paper book titled Eat to Live with white, green and orange cover text."
+    centre: [-4.9488109416725559, -1.8217500747781847]
+    size: [0.14050000000000001, 0.050599999999999999, 0.23999999999999999]
+    yaw: 1.5648622559783365
+    observations: 17
+    first_seen: 1790575347.8778119
+    last_seen: 1790575983.8759081
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 6512.5981823501643
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: true
+    checked: true
+  - id: 72
+    label: "stool"
+    votes: {"coffee table": 0.69921875, "stool": 0.737304688}
+    name: "stool"
+    caption: "The stool has a light brown wooden frame and a padded beige top."
+    centre: [-2, -3.8399999141693115]
+    size: [0.15999988555908204, 0.63999990463256839, 0.40000000000000002]
+    yaw: 0
+    observations: 3
+    first_seen: 1790575368.8799489
+    last_seen: 1790575436.2757437
+    misses: 0
+    top_seen: true
+    state: removed
+    best_view_score: 1011.6314827732276
+    operator_label: ""
+    operator_named: false
+    removed_by: "clean-up: inside O24"
+    box_pinned: false
+    checked: false
+  - id: 112
+    label: "desk"
+    votes: {"desk": 1.0078125}
+    name: ""
+    caption: ""
+    centre: [-5.4600000381469727, -2.8000000715255737]
+    size: [0.040000000000000001, 0.79999999046325687, 0.84000000000000008]
+    yaw: 0
+    observations: 2
+    first_seen: 1790575825.3858347
+    last_seen: 1790575954.6779437
+    misses: 0
+    top_seen: true
+    state: removed
+    best_view_score: 94178.790234375017
+    operator_label: ""
+    operator_named: false
+    removed_by: "removed by hand: part of a wall"
+    box_pinned: false
+    checked: false
+  - id: 139
+    label: "wardrobe"
+    votes: {"cabinet": 8.15478516, "chair": 0.486328125, "desk": 1.50390625, "door": 2.25244141, "dresser": 3.15332031, "mirror": 0.971679688, "picture frame": 0.399902344, "shelf": 5.18359375, "wardrobe": 8934, "window": 0.733886719}
+    name: "wooden cabinet"
+    caption: "A dark brown wooden cabinet with ornate silver metal corner brackets and vertical paneling."
+    centre: [7.9639546707931466, 4.3999275853446047]
+    size: [1.0500000156462184, 1.6000000245869159, 1.8]
+    yaw: 0
+    observations: 6794
+    first_seen: 1790576011.8783784
+    last_seen: 1794481362.6177871
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 53046.691789147633
+    operator_label: "wardrobe"
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 143
+    label: "potted plant"
+    votes: {"potted plant": 1.06323242}
+    name: ""
+    caption: ""
+    centre: [4.8600001335144043, 0.93999999761581421]
+    size: [0.040000000000000001, 0.12000004291534425, 0.48000000000000009]
+    yaw: 0
+    observations: 2
+    first_seen: 1790576065.7961373
+    last_seen: 1790576068.879679
+    misses: 0
+    top_seen: true
+    state: removed
+    best_view_score: 2177.1289789419825
+    operator_label: ""
+    operator_named: false
+    removed_by: "removed by hand: part of a wall"
+    box_pinned: false
+    checked: false
+  - id: 145
+    label: "filing cabinet"
+    votes: {"filing cabinet": 0.782714844, "mirror": 0.32421875}
+    name: ""
+    caption: ""
+    centre: [13.160000324249268, 0.93999999761581421]
+    size: [2.1599998855590821, 0.19999996662139893, 0.92000000000000004]
+    yaw: 0
+    observations: 3
+    first_seen: 1790576083.6784198
+    last_seen: 1790576888.6797519
+    misses: 0
+    top_seen: false
+    state: removed
+    best_view_score: 13789.777580022812
+    operator_label: ""
+    operator_named: false
+    removed_by: "removed by hand: part of a wall"
+    box_pinned: false
+    checked: false
+  - id: 146
+    label: "bed"
+    votes: {"bag": 0.357666016, "bed": 22.8210449, "bench": 9.90478516, "blanket": 1.30053711, "bottle": 0.5, "bowl": 2.8918457, "cat": 1.87817383, "chair": 6.7668457, "desk": 1.02539062, "dog": 0.372070312, "laptop": 0.441650391, "mirror": 0.325927734, "pillow": 44.2287598, "plate": 0.372070312, "sink": 3.09619141, "sofa": 1.18798828, "spoon": 0.345214844, "stool": 1.87890625, "suitcase": 1.04101562, "tray": 1.57202148}
+    name: "day bed"
+    caption: "A wooden sofa with a white cushion and a patterned backrest."
+    centre: [12.213954734123082, 5.4749276006182956]
+    size: [1.9500000305473806, 0.75000001192092891, 1.1600000000000001]
+    yaw: 0
+    observations: 147
+    first_seen: 1790576083.8799255
+    last_seen: 1790577367.5776579
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 94466.133265774901
+    operator_label: "bed"
+    operator_named: true
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 162
+    label: "shelf"
+    votes: {"bag": 1.43945312, "bench": 5.48925781, "box": 2.46850586, "bucket": 2.13842773, "chair": 5.20117188, "cooking pot": 0.647949219, "desk": 1.16137695, "ladder": 0.544921875, "pillow": 1.81762695, "shelf": 5.47949219, "suitcase": 3.93286133, "tv stand": 1.14306641}
+    name: "shelf"
+    caption: "A wooden shelf with a black metal frame."
+    centre: [2.8221510254096556, -3.367890464963299]
+    size: [1.0972, 0.502, 1.8800000000000001]
+    yaw: 1.5648622559783365
+    observations: 56
+    first_seen: 1790576186.8803077
+    last_seen: 1790577317.6777325
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 63283.71900903713
+    operator_label: "shelf"
+    operator_named: false
+    removed_by: ""
+    box_pinned: true
+    checked: true
+  - id: 167
+    label: "trash can"
+    votes: {"trash can": 2.08666992, "vase": 0.385009766}
+    name: "trash can"
+    caption: "A black plastic waste basket with a tapered shape."
+    centre: [9.3400001525878906, -5.7999999523162842]
+    size: [0.35999969482421873, 0.24000028610229493, 0.36000000000000004]
+    yaw: 0
+    observations: 5
+    first_seen: 1790576224.7820146
+    last_seen: 1790576333.7860842
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 1592.9276567874476
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 168
+    label: "laptop"
+    votes: {"laptop": 12.7949219}
+    name: "laptop"
+    caption: "A black laptop with an open screen displaying a blue desktop."
+    centre: [5.8399999141693115, -5.3599998950958252]
+    size: [0.40000013351440428, 0.48000005722045896, 0.23999999999999999]
+    yaw: 0
+    observations: 15
+    first_seen: 1790576228.6817753
+    last_seen: 1790576398.7779605
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 10496.263204183488
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 188
+    label: "potted plant"
+    votes: {"potted plant": 1.83886719, "vase": 2.47949219}
+    name: "potted plant"
+    caption: "A green leafy plant growing in a terracotta pot."
+    centre: [3.059999942779541, 1.3999999761581421]
+    size: [0.44000009536743162, 0.48000005722045896, 1.3600000000000001]
+    yaw: 0
+    observations: 5
+    first_seen: 1790576465.878417
+    last_seen: 1790576540.8778517
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 37875.756879558612
+    operator_label: "potted plant"
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 189
+    label: "nightstand"
+    votes: {"chair": 3.6340332, "desk": 0.445556641, "nightstand": 8.95361328}
+    name: "nightstand"
+    caption: "A dark wooden bookstand with carved legs and an angled ledge."
+    centre: [3.7804368925736576, 5.7554326456549658]
+    size: [0.56779999999999997, 0.42420000000000002, 0.76000000000000001]
+    yaw: -0.0050678679800122738
+    observations: 14
+    first_seen: 1790576472.7775502
+    last_seen: 1790577104.5779071
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 21035.189386724029
+    operator_label: ""
+    operator_named: true
+    removed_by: ""
+    box_pinned: true
+    checked: true
+  - id: 190
+    label: "clock"
+    votes: {"clock": 7.07177734}
+    name: "clock"
+    caption: "A small round antique pocket watch with a winding stem and loop at the top."
+    centre: [3.7660164023756337, 5.7066683755624963]
+    size: [0.1095, 0.053999999999999999, 0.16000000000000003]
+    yaw: -0.0059340708165601412
+    observations: 8
+    first_seen: 1790576472.7776501
+    last_seen: 1790577095.6779258
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 815.7218800066039
+    operator_label: ""
+    operator_named: true
+    removed_by: ""
+    box_pinned: true
+    checked: true
+  - id: 195
+    label: "desk"
+    votes: {"desk": 0.647705078}
+    name: ""
+    caption: ""
+    centre: [2.5799999237060547, 3.440000057220459]
+    size: [0.040000000000000001, 0.55999998092651371, 0.40000000000000002]
+    yaw: 0
+    observations: 2
+    first_seen: 1790576498.7756124
+    last_seen: 1790576499.7775259
+    misses: 0
+    top_seen: true
+    state: removed
+    best_view_score: 45557.550656944513
+    operator_label: ""
+    operator_named: false
+    removed_by: "removed by hand: part of a wall"
+    box_pinned: false
+    checked: false
+  - id: 197
+    label: "mirror"
+    votes: {"filing cabinet": 0.305664062, "mirror": 0.348632812}
+    name: ""
+    caption: ""
+    centre: [3.940000057220459, 0.97999998927116394]
+    size: [1.9600000762939453, 0.11999998331069947, 0.68000000000000005]
+    yaw: 0
+    observations: 2
+    first_seen: 1790576524.6839409
+    last_seen: 1790576536.7835574
+    misses: 0
+    top_seen: false
+    state: removed
+    best_view_score: 4058.876879978925
+    operator_label: ""
+    operator_named: false
+    removed_by: "removed by hand: part of a wall"
+    box_pinned: false
+    checked: false
+  - id: 202
+    label: "trash can"
+    votes: {"trash can": 5.86987305}
+    name: "trash can"
+    caption: "A small black cylindrical wastebasket."
+    centre: [8.8699350031540138, 1.2963038876059221]
+    size: [0.2707, 0.20419999999999999, 0.36000000000000004]
+    yaw: -0.0059340708165601412
+    observations: 10
+    first_seen: 1790576661.3816352
+    last_seen: 1790576889.779814
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 2404.7542590228841
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: true
+    checked: true
+  - id: 213
+    label: "desk"
+    votes: {"desk": 1.17749023}
+    name: "floor"
+    caption: "A wooden floor with a visible shadow of a person."
+    centre: [10.819999694824219, 4.9000000953674316]
+    size: [4.2799997711181641, 1.9600000762939453, 0.080000000000000002]
+    yaw: 0
+    observations: 3
+    first_seen: 1790576757.5816326
+    last_seen: 1790576829.591634
+    misses: 0
+    top_seen: true
+    state: removed
+    best_view_score: 56025.500094417694
+    operator_label: ""
+    operator_named: false
+    removed_by: "clean-up: the floor"
+    box_pinned: false
+    checked: false
+  - id: 228
+    label: "desk"
+    votes: {"desk": 1.95263672}
+    name: "floor"
+    caption: "The object is a wooden floor with visible planks and varying shades of brown."
+    centre: [9.5399999618530273, 2.1800000071525574]
+    size: [1.800000228881836, 2.199999966621399, 0.080000000000000002]
+    yaw: 0
+    observations: 4
+    first_seen: 1790576884.6141834
+    last_seen: 1790576885.6859708
+    misses: 0
+    top_seen: true
+    state: removed
+    best_view_score: 75761.154089283664
+    operator_label: ""
+    operator_named: false
+    removed_by: "clean-up: the floor"
+    box_pinned: false
+    checked: false
+  - id: 232
+    label: "crate"
+    votes: {"basket": 16.6489258}
+    name: "plastic crate"
+    caption: "orange plastic crate with grid-like ventilation holes and reinforced handles"
+    centre: [9.9800000190734863, -5.5800001621246338]
+    size: [0.60000041961669925, 0.44000009536743162, 0.28000000000000003]
+    yaw: 0
+    observations: 14
+    first_seen: 1790576924.6778355
+    last_seen: 1790577055.7779424
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 18283.297678697272
+    operator_label: "crate"
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 233
+    label: "shelf"
+    votes: {"bench": 1.57592773, "cabinet": 0.676757812, "coat rack": 0.5546875, "desk": 4.98950195, "ladder": 0.325927734, "rug": 0.653808594, "shelf": 1.67871094}
+    name: "shelf"
+    caption: "A wooden shelf with black metal frame holding a box."
+    centre: [12.038954731515378, -5.650072564784594]
+    size: [2.5000000387430195, 0.70000001043081284, 1.8]
+    yaw: 0
+    observations: 21
+    first_seen: 1790576093.7819872
+    last_seen: 1790577051.6819651
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 58607.944414645317
+    operator_label: "shelf"
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 234
+    label: "cardboard box"
+    votes: {"bag": 0.776855469, "suitcase": 0.310791016}
+    name: "cardboard box"
+    caption: "A brown cardboard box secured with a white strap."
+    centre: [11.519999980926514, -5.5199999809265137]
+    size: [0.47999958038330076, 0.47999958038330076, 0.40000000000000002]
+    yaw: 0
+    observations: 3
+    first_seen: 1790576924.6776333
+    last_seen: 1790577051.6819651
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 6881.8702208753675
+    operator_label: "cardboard box"
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 243
+    label: "book"
+    votes: {"book": 1}
+    name: ""
+    caption: ""
+    centre: [-4.9452505200783428, -1.2217606387061224]
+    size: [0.14050000000000001, 0.050599999999999999, 0.20000000000000018]
+    yaw: 1.5648622559783365
+    observations: 2
+    first_seen: 1790606722.4193652
+    last_seen: 1790606722.4193652
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 0
+    operator_label: "book"
+    operator_named: false
+    removed_by: ""
+    box_pinned: true
+    checked: true
+  - id: 244
+    label: "mug"
+    votes: {"mug": 1}
+    name: ""
+    caption: ""
+    centre: [-3.223621219842705, 2.4180872362153214]
+    size: [0.15466568725865398, 0.14155634304466475, 0.12000000000000011]
+    yaw: -0.0050678679800122738
+    observations: 2
+    first_seen: 1790606722.5014484
+    last_seen: 1790606722.5014484
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 0
+    operator_label: "mug"
+    operator_named: false
+    removed_by: ""
+    box_pinned: true
+    checked: true
+  - id: 245
+    label: "bowl"
+    votes: {"bowl": 1}
+    name: ""
+    caption: ""
+    centre: [-2.370965869211624, 2.8630353826775665]
+    size: [0.16980000000000001, 0.1663, 0.080000000000000071]
+    yaw: -0.0059340708165601412
+    observations: 2
+    first_seen: 1790606722.5799725
+    last_seen: 1790606722.5799725
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 0
+    operator_label: "bowl"
+    operator_named: false
+    removed_by: ""
+    box_pinned: true
+    checked: true
+  - id: 246
+    label: "bookshelf"
+    votes: {"book": 2.15161133, "bookshelf": 1}
+    name: ""
+    caption: ""
+    centre: [8.7999997138977051, 3.8000000715255737]
+    size: [0.39999965667724607, 1.1200001621246338, 1.5600000000000001]
+    yaw: 0
+    observations: 8
+    first_seen: 1790576761.2777901
+    last_seen: 1790606722.6664555
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 371.13501492887735
+    operator_label: "bookshelf"
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: true
+  - id: 247
+    label: "cardboard box"
+    votes: {"cardboard box": 1}
+    name: ""
+    caption: ""
+    centre: [2.8221510254096556, -3.367890464963299]
+    size: [0.38700000000000001, 0.51590000000000003, 0.35999999999999999]
+    yaw: -0.0059340708165601412
+    observations: 2
+    first_seen: 1790606722.7577851
+    last_seen: 1790606722.7577851
+    misses: 0
+    top_seen: true
+    state: active
+    best_view_score: 0
+    operator_label: "cardboard box"
+    operator_named: false
+    removed_by: ""
+    box_pinned: true
+    checked: true
+  - id: 248
+    label: "wardrobe"
+    votes: {"wardrobe": 132}
+    name: ""
+    caption: ""
+    centre: [-4.6200000047683716, 7.6400001049041748]
+    size: [1.7999999904632569, 0.88000062942504886, 1.5600000000000001]
+    yaw: 0
+    observations: 99
+    first_seen: 1794481363.3168352
+    last_seen: 1794481404.2236178
+    misses: 0
+    top_seen: false
+    state: active
+    best_view_score: 36545.841119766235
+    operator_label: ""
+    operator_named: false
+    removed_by: ""
+    box_pinned: false
+    checked: false
+events:
+  - {t: 1794481363.5172203, id: 248, kind: appeared, label: "wardrobe", at: [-4.6200000047683716, 7.6400001049041748]}
+  - {t: 1794481363.5173166, id: 57, kind: missing, label: "counter", at: [-3.1542771428414773, 5.677733137074009]}
+  - {t: 1794481365.8172522, id: 57, kind: removed, label: "counter", at: [-3.1542771428414773, 5.677733137074009]}

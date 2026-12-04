@@ -60,7 +60,7 @@ SIM_START_DELAY_S = 2.0
 # after spawn, it bakes in a wrong gravity and diverges.
 FASTLIO_EXTRA_DELAY_S = 10.0
 
-WORLDS = ("navigation", "perception", "manipulation", "tabletop", "lio", "apartment")
+WORLDS = ("navigation", "perception", "manipulation", "tabletop", "lio", "apartment", "office", "two_floor", "pcd_room")
 ODOMETRY_SOURCES = ("ground_truth", "fast_lio")
 
 EXPECTED_RMW = "rmw_fastrtps_cpp"
@@ -333,7 +333,8 @@ def _launch_setup(context, *args, **kwargs):
             "'manipulation' (one object on a pedestal at arm's length, for the skill tests), "
             "'tabletop' (several objects on a table, for perception), 'lio' (the walled, "
             "asymmetric room for scoring LiDAR-inertial odometry) or 'apartment' (five "
-            "furnished rooms off a hallway, for the semantic map and exploration)."
+            "furnished rooms off a hallway, for the semantic map and exploration), "
+            "or 'office' (reception, meeting room, workstations, kitchen and archive)."
         )
     pinned = os.path.join(BRINGUP_SHARE, "mjcf", f"g1_{world}_pinned_scene.xml")
     if pin_pelvis and sensors and not os.path.isfile(pinned):
@@ -346,6 +347,12 @@ def _launch_setup(context, *args, **kwargs):
         )
 
     sim_env = dict(os.environ)
+    if _flag(context, "stair_assist"):
+        if world != "two_floor" or pin_pelvis or not sensors:
+            raise RuntimeError("stair_assist requires world:=two_floor sensors:=true pin_pelvis:=false")
+        sim_env["GROVE_G1_STAIR_SCAN_ASSIST"] = "1"
+    else:
+        sim_env.pop("GROVE_G1_STAIR_SCAN_ASSIST", None)
     sim_env["LD_LIBRARY_PATH"] = UNITREE_ROBOTICS_LIB + ":" + sim_env.get("LD_LIBRARY_PATH", "")
 
     actions = []
@@ -377,6 +384,10 @@ def generate_launch_description():
     return LaunchDescription(
         [
             DeclareLaunchArgument(
+                "stair_assist", default_value="false",
+                description="SIM ONLY: kinematic two-floor sensor scan trajectory; not locomotion.",
+            ),
+            DeclareLaunchArgument(
                 "headless",
                 default_value="true",
                 description="Run unitree_mujoco against our own managed Xvfb (no GUI window).",
@@ -389,7 +400,8 @@ def generate_launch_description():
                 "against; 'manipulation' is one object at arm's length; 'tabletop' is several "
                 "objects on a pedestal, for perception; 'lio' is the walled room for scoring "
                 "odometry; 'apartment' is five furnished rooms off a hallway, built from fetched "
-                "assets (scripts/setup-world-assets.sh).",
+                "assets (scripts/setup-world-assets.sh); 'office' reuses those assets for a "
+                "new office floor plan.",
             ),
             DeclareLaunchArgument(
                 "rviz",
