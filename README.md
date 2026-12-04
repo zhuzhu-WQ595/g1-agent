@@ -88,40 +88,6 @@
 
 ![Pick and place demo](docs/media/grove_pick_place_demo.gif)
 
-## Architecture
-
-![Grove-G1 architecture](docs/media/architecture.svg)
-
-You talk to NervROS on the host. It plans with the robot's skills and hands each mission to
-`nervros_executor`, which ticks the same leaves as the demos' trees. On the robot, the simulator
-becomes the physical G1 and the LiDAR front end becomes `livox_ros_driver2`. Everything above the
-DDS rail stays the same. Two rules shape the design, and both hold in simulation too:
-
-- Only the hardware component writes `rt/lowcmd`. Each joint belongs to exactly one controller,
-  and a joint no controller claims is unpowered, so owning a joint is what makes it hold.
-- Commanding `rt/lowcmd` means owning balance. There is no onboard controller underneath to catch
-  a mistake.
-
-## Packages
-
-| Package | What it does |
-|---|---|
-| [`g1_bringup`](workspace/src/g1_bringup) | The entry point: launch files, scenes and config that compose everything below. |
-| [`g1_description`](workspace/src/g1_description) | The G1 URDF and its `ros2_control` xacro wrapper. |
-| [`g1_hardware_interface`](workspace/src/g1_hardware_interface) | `ros2_control` plugin that owns all 29 body motors over `rt/lowcmd`. |
-| [`g1_hand_interface`](workspace/src/g1_hand_interface) | `ros2_control` plugin for one Dex3-1 hand, on the hand's own SDK channels. |
-| [`g1_controllers`](workspace/src/g1_controllers) | The locomotion policy, its chained safety controller and the freeze controllers. |
-| [`g1_state_estimation`](workspace/src/g1_state_estimation) | Odometry (`odom` to `base_footprint`) and the TF chain Nav2 needs. |
-| [`g1_sensor_relay`](workspace/src/g1_sensor_relay) | The LiDAR, cameras, IMU and object poses sampled inside the simulator. |
-| [`g1_navigation`](workspace/src/g1_navigation) | SLAM Toolbox mapping, AMCL localization and Nav2, with the keepout filter NervROS's zones feed (`keepout:=true`). |
-| [`g1_locomotion`](workspace/src/g1_locomotion) | Walks the base into arm's reach of a measured object, and back out. |
-| [`g1_moveit_config`](workspace/src/g1_moveit_config) | MoveIt: arm and hand planning groups, kinematics, the octomap. |
-| [`g1_manipulation`](workspace/src/g1_manipulation) | Pick and place as actions, and the object poses behind them. |
-| [`g1_perception`](workspace/src/g1_perception) | Objects named in text, measured from the camera, plus grasp generation and instruction grounding. |
-| [`g1_vla`](workspace/src/g1_vla) | Learned grasping: a policy's action chunks, checked against the planning scene before they run. |
-| [`g1_orchestration`](workspace/src/g1_orchestration) | The behaviour trees that turn navigation and manipulation into missions, and `nervros_executor`, which checks and runs NervROS's, pauses and resumes them, and hands one step's result to the next. |
-| [`g1_msgs`](workspace/src/g1_msgs) | The stack's own actions, services and messages. |
-
 ### canopy and NervROS
 
 Two parts are their own repositories, checked out as submodules. Neither knows about the G1: the
