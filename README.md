@@ -20,6 +20,16 @@
 
 探索大语言模型、语义世界模型与传统机器人感知、规划及控制算法的深度融合，研究人形机器人在复杂环境中的自主感知、空间认知、决策规划与任务执行能力。
 
+## 演示视频
+
+**自主导航验证：**
+
+[g1_nav_verify.mp4](docs/media/g1_nav_verify.mp4)
+
+**NervROS 自然语言任务执行：**
+
+[g1_nervros_demo.mp4](docs/media/g1_nervros_demo.mp4)
+
 ## What it does
 
 - **Walking.** A learned locomotion policy walks and balances the robot. It runs at 50 Hz as a
@@ -77,18 +87,6 @@
 ### Pick and place
 
 ![Pick and place demo](docs/media/grove_pick_place_demo.gif)
-
-### Navigation verification
-
-[g1_nav_verify.mp4](docs/media/g1_nav_verify.mp4)
-
-### Talking to the robot with NervROS
-
-[g1_nervros_demo.mp4](docs/media/g1_nervros_demo.mp4)
-
-*NervROS fetches a mug for the simulated G1: the plan, the approval, then the walk, the pick and
-the place, four times faster while the robot works. NervROS's
-[guide](https://github.com/Adyansh04/nervros/blob/main/docs/guide.md) has a video of most uses.*
 
 ## Architecture
 
